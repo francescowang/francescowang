@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://github.com/p-e-w/heretic/issues/601'>Farewell</a></td><td>591 👍</td><td>262 💬</td></tr>
-<tr><td>2.</td><td><a href='https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks'>Audible removes download option for purchased audiobooks</a></td><td>256 👍</td><td>115 💬</td></tr>
-<tr><td>3.</td><td><a href='https://xinyadu.github.io/blog/claude-code-sabotage.html'>Claude Code sabotage: preliminary benchmarking</a></td><td>334 👍</td><td>118 💬</td></tr>
-<tr><td>4.</td><td><a href='https://pages.ethanmdavidson.com/ai-physics-breakthrough'>Physics Breakthrough Simulator</a></td><td>41 👍</td><td>4 💬</td></tr>
-<tr><td>5.</td><td><a href='https://malspark.com/blog/malicious-gguf-models-hugging-face/'>GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Vi...</a></td><td>90 👍</td><td>31 💬</td></tr>
-<tr><td>6.</td><td><a href='https://scriptor-pro.github.io/luciole-mono/'>Show HN: Luciole Mono – terminal font designed for legibility</a></td><td>71 👍</td><td>33 💬</td></tr>
-<tr><td>7.</td><td><a href='https://unkernel.dev'>Unkernel: Real Linux kernel, compiled to WebAssembly</a></td><td>469 👍</td><td>124 💬</td></tr>
-<tr><td>8.</td><td><a href='https://www.filfre.net/2026/11/diablo-ii/'>Diablo II</a></td><td>104 👍</td><td>39 💬</td></tr>
-<tr><td>9.</td><td><a href='https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding'>Loom seamlessly combines weaving, knitting and braiding</a></td><td>222 👍</td><td>28 💬</td></tr>
-<tr><td>10.</td><td><a href='https://www-cs-faculty.stanford.edu/~knuth/moratorium.html'>Knuth: Moratorium on Error Reports</a></td><td>288 👍</td><td>148 💬</td></tr>
+<tr><td>1.</td><td><a href='https://cs.stanford.edu/~knuth/moratorium.html'>Donald Knuth suspends error bounties due to an influx of AI-generat...</a></td><td>314 👍</td><td>60 💬</td></tr>
+<tr><td>2.</td><td><a href='https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks'>Audible removes download option for purchased audiobooks</a></td><td>786 👍</td><td>337 💬</td></tr>
+<tr><td>3.</td><td><a href='https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/'>Computer Disease</a></td><td>132 👍</td><td>44 💬</td></tr>
+<tr><td>4.</td><td><a href='https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing'>Gmail "Send as" ends January 2027</a></td><td>19 👍</td><td>0 💬</td></tr>
+<tr><td>5.</td><td><a href='https://xinyadu.github.io/blog/claude-code-sabotage.html'>Claude Code sabotage: preliminary benchmarking</a></td><td>780 👍</td><td>265 💬</td></tr>
+<tr><td>6.</td><td><a href='https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive'>5.0 Earthquake West of LA</a></td><td>64 👍</td><td>24 💬</td></tr>
+<tr><td>7.</td><td><a href='https://elliotbonneville.com/a-715-painting/'>Show HN: I spent $715 on Fable 5.2 tokens to make this painting fro...</a></td><td>16 👍</td><td>6 💬</td></tr>
+<tr><td>8.</td><td><a href='https://malspark.com/blog/malicious-gguf-models-hugging-face/'>GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Vi...</a></td><td>206 👍</td><td>59 💬</td></tr>
+<tr><td>9.</td><td><a href='https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive'>Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Cons...</a></td><td>15 👍</td><td>5 💬</td></tr>
+<tr><td>10.</td><td><a href='https://twitter.com/TimSweeneyEpic/status/2126682647862862063'>Silently degrading the model's capabilities IS sabotage</a></td><td>346 👍</td><td>125 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>28 Nov 2026, 15:51 UTC</b> · Data from Hacker News</sub>
+<b>28 Nov 2026, 20:26 UTC</b>
 
 ---
 
