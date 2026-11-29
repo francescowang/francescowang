@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://github.com/google-antigravity/antigravity-cli/issues/1890'>Google Antigravity ACP using "custom-agent" consumes 4x quota per t...</a></td><td>342 👍</td><td>168 💬</td></tr>
-<tr><td>2.</td><td><a href='https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/'>Your family should have a shared two-factor authentication code</a></td><td>65 👍</td><td>17 💬</td></tr>
-<tr><td>3.</td><td><a href='https://github.com/abedegno/borland-reborn'>Borland's DOS compilers, rebuilt from their own binaries</a></td><td>82 👍</td><td>22 💬</td></tr>
-<tr><td>4.</td><td><a href='https://twitter.com/complex_maths/status/2126864616538165581'>Google account banned due to Gemini usage</a></td><td>261 👍</td><td>154 💬</td></tr>
-<tr><td>5.</td><td><a href='https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/'>Disk Utility needs loving care and attention</a></td><td>83 👍</td><td>32 💬</td></tr>
-<tr><td>6.</td><td><a href='https://pdfbop.com/'>Show HN: A free online PDF editor that runs in the browser</a></td><td>16 👍</td><td>10 💬</td></tr>
-<tr><td>7.</td><td><a href='https://tldraw.dev/blog/a-review-of-design-tool-hover-areas'>An exhaustive review of design tool hover areas</a></td><td>41 👍</td><td>8 💬</td></tr>
-<tr><td>8.</td><td><a href='https://arxiv.org/abs/2609.37693'>FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have</a></td><td>166 👍</td><td>51 💬</td></tr>
-<tr><td>9.</td><td><a href='http://telecom.csail.mit.edu/judy-sammel.html'>Get a Cable Modem Go to Jail (1999)</a></td><td>112 👍</td><td>63 💬</td></tr>
-<tr><td>10.</td><td><a href='https://www.attentionshoppers.net/'>Attention Kmart shoppers – music played over the store PA</a></td><td>412 👍</td><td>111 💬</td></tr>
+<tr><td>1.</td><td><a href='https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/'>Why I can't sell you a €1 email inbox</a></td><td>314 👍</td><td>142 💬</td></tr>
+<tr><td>2.</td><td><a href='https://bencane.com/posts/2026-11-25-failover-often/'>If you want failover to work well, use it often</a></td><td>167 👍</td><td>41 💬</td></tr>
+<tr><td>3.</td><td><a href='https://arxiv.org/abs/2611.27425'>TrojanMaxxing: One-shotting VLM backdoors with weight-space program...</a></td><td>154 👍</td><td>57 💬</td></tr>
+<tr><td>4.</td><td><a href='https://www.expressvpn.com/research/2billion-credentials-exposed'>Nearly 2B credentials exposed in a publicly accessible database</a></td><td>114 👍</td><td>51 💬</td></tr>
+<tr><td>5.</td><td><a href='https://economy.fogpier.com/'>How the US Economy Works – an interactive map</a></td><td>13 👍</td><td>3 💬</td></tr>
+<tr><td>6.</td><td><a href='https://github.com/google-antigravity/antigravity-cli/issues/1890'>Google Antigravity ACP using "custom-agent" consumes 4x quota per t...</a></td><td>532 👍</td><td>271 💬</td></tr>
+<tr><td>7.</td><td><a href='https://idw-online.de/en/news881452'>Microplastics in household dust</a></td><td>54 👍</td><td>81 💬</td></tr>
+<tr><td>8.</td><td><a href='https://dynomight.net/thanks-6/'>Underrated reasons to be thankful VI</a></td><td>47 👍</td><td>7 💬</td></tr>
+<tr><td>9.</td><td><a href='https://github.com/abedegno/borland-reborn'>Borland's DOS compilers, rebuilt from their own binaries</a></td><td>165 👍</td><td>68 💬</td></tr>
+<tr><td>10.</td><td><a href='https://ailately.com/articles/chip-smuggling-route-to-china'>Four federal cases trace $974M in Nvidia chips and servers to China</a></td><td>67 👍</td><td>8 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>29 Nov 2026, 15:53 UTC</b> · Data from Hacker News</sub>
+<b>29 Nov 2026, 20:45 UTC</b>
 
 ---
 
