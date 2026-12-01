@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://github.com/QuixiAI/nvdriver'>Nvdriver is a clean-room, open-source Rust Linux kernel driver for ...</a></td><td>619 👍</td><td>340 💬</td></tr>
-<tr><td>2.</td><td><a href='https://twitter.com/justalexoki/status/2127397764250456277'>Cryptanalytic result from Anthropic: paper title leaked</a></td><td>154 👍</td><td>245 💬</td></tr>
-<tr><td>3.</td><td><a href='https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/'>DoorDash reduced LLM search costs by 98% without losing accuracy</a></td><td>55 👍</td><td>14 💬</td></tr>
-<tr><td>4.</td><td><a href='https://weights-as-code.pages.dev/'>I built an LLM where Gemini 4 wrote the initial weights as code</a></td><td>408 👍</td><td>139 💬</td></tr>
-<tr><td>5.</td><td><a href='https://piyh.github.io/transistor-history-vs-flagship-devices/'>A 5090 has more transistors than existed on the planet in 1968</a></td><td>142 👍</td><td>50 💬</td></tr>
-<tr><td>6.</td><td><a href='https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud'>US public sector cyberdefenders can find vulnerabilities with Mytho...</a></td><td>95 👍</td><td>39 💬</td></tr>
-<tr><td>7.</td><td><a href='https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da'>Netflix Turns Low-Fidelity Media into Production-Grade HDR with Glo...</a></td><td>17 👍</td><td>5 💬</td></tr>
-<tr><td>8.</td><td><a href='https://rtfeldman.com/roc-0.1.0'>Roc version 0.1.0, eight years in the making</a></td><td>367 👍</td><td>77 💬</td></tr>
-<tr><td>9.</td><td><a href='https://darioamodei.com/post/we-must-pace-the-frontier-part-2'>We Must Pace the Frontier, Part 2</a></td><td>147 👍</td><td>249 💬</td></tr>
-<tr><td>10.</td><td><a href='https://github.com/nfzerox/iOSOniPodNano'>iOS on iPod Nano</a></td><td>49 👍</td><td>8 💬</td></tr>
+<tr><td>1.</td><td><a href='https://cirg.org/statements/1/?dedupe'>Initial Assessment of Anthropic's Findings on Lattice Cryptography ...</a></td><td>347 👍</td><td>220 💬</td></tr>
+<tr><td>2.</td><td><a href='https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf'>Galactic quasi-polynomial quantum algorithms for integral and modul...</a></td><td>183 👍</td><td>72 💬</td></tr>
+<tr><td>3.</td><td><a href='https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/'>Best Buy will officially sell physical media in stores again</a></td><td>189 👍</td><td>124 💬</td></tr>
+<tr><td>4.</td><td><a href='https://www.crowdgpt.net/'>CrowdGPT – A Collaboratively Trained AI</a></td><td>324 👍</td><td>123 💬</td></tr>
+<tr><td>5.</td><td><a href='https://twitter.com/justalexoki/status/2127397764250456277'>Cryptanalytic result from Anthropic: paper title leaked</a></td><td>528 👍</td><td>712 💬</td></tr>
+<tr><td>6.</td><td><a href='https://usb2shell.com/'>Usb2shell: Root on Linux from a USB Plug-In</a></td><td>143 👍</td><td>54 💬</td></tr>
+<tr><td>7.</td><td><a href='https://github.com/QuixiAI/nvdriver'>Nvdriver is a clean-room, open-source Rust Linux kernel driver for ...</a></td><td>813 👍</td><td>410 💬</td></tr>
+<tr><td>8.</td><td><a href='https://adventofpuzzles.io/'>Advent of Puzzles – An advent calendar with 25 logic puzzles</a></td><td>62 👍</td><td>21 💬</td></tr>
+<tr><td>9.</td><td><a href='https://bel.belfortlabs.com/'>Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second</a></td><td>64 👍</td><td>23 💬</td></tr>
+<tr><td>10.</td><td><a href='https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia'>Red heads are linked to a mutation that makes them resistant to ane...</a></td><td>20 👍</td><td>8 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>30 Nov 2026, 19:45 UTC</b> · Data from Hacker News</sub>
+<b>01 Dec 2026, 02:50 UTC</b>
 
 ---
 
