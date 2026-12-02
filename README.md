@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://www.aboutamazon.com/amazon-ergo'>Amazon Ergo: A fast, cost-effective open-weights model</a></td><td>1112 👍</td><td>456 💬</td></tr>
-<tr><td>2.</td><td><a href='https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/'>Can we stop with the vulnerability fear, uncertainty and doubt, please</a></td><td>74 👍</td><td>26 💬</td></tr>
-<tr><td>3.</td><td><a href='https://github.com/Vinay-Umrethe/heretic'>Repository Is Maintained by the New Official Heretic Community</a></td><td>25 👍</td><td>0 💬</td></tr>
-<tr><td>4.</td><td><a href='https://adventofcode.com/'>Advent of Code 2026</a></td><td>413 👍</td><td>530 💬</td></tr>
-<tr><td>5.</td><td><a href='https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers'>Bacteria linked to inflammatory bowel disease identified with help ...</a></td><td>172 👍</td><td>47 💬</td></tr>
-<tr><td>6.</td><td><a href='https://astral.sh/blog/ty-1.0'>Ty 1.0: Fast Python type checker and language server</a></td><td>484 👍</td><td>117 💬</td></tr>
-<tr><td>7.</td><td><a href='https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/'>Michael Levin's "Platonic Space Hypothesis" aims to explain emergen...</a></td><td>117 👍</td><td>61 💬</td></tr>
-<tr><td>8.</td><td><a href='https://atproto.com/blog/the-spaces-public-beta-is-now-live'>ATProto's private data protocol is now in beta</a></td><td>258 👍</td><td>114 💬</td></tr>
-<tr><td>9.</td><td><a href='https://caveman.so/news/introducing-caveling-2-mini'>Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)</a></td><td>92 👍</td><td>13 💬</td></tr>
-<tr><td>10.</td><td><a href='https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html'>Warren Buffett has died</a></td><td>1264 👍</td><td>496 💬</td></tr>
+<tr><td>1.</td><td><a href='https://deepmind.google/models/gemma/cellgemma/'>CellGemma – Model built to help accelerate discovery of new cancer ...</a></td><td>151 👍</td><td>36 💬</td></tr>
+<tr><td>2.</td><td><a href='https://www.aboutamazon.com/amazon-ergo'>Amazon Ergo: A fast, cost-effective open-weights model</a></td><td>1514 👍</td><td>604 💬</td></tr>
+<tr><td>3.</td><td><a href='https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0'>TinyGo 0.45.0</a></td><td>182 👍</td><td>17 💬</td></tr>
+<tr><td>4.</td><td><a href='https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/'>Code-driven AI illustrations are more useful than images from image...</a></td><td>240 👍</td><td>129 💬</td></tr>
+<tr><td>5.</td><td><a href='https://openmono.com/'>OpenMono: The open-source mono font</a></td><td>203 👍</td><td>62 💬</td></tr>
+<tr><td>6.</td><td><a href='https://adventofcode.com/'>Advent of Code 2026</a></td><td>548 👍</td><td>598 💬</td></tr>
+<tr><td>7.</td><td><a href='https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html'>Paprika Powers This Village in Serbia</a></td><td>60 👍</td><td>23 💬</td></tr>
+<tr><td>8.</td><td><a href='https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers'>Bacteria linked to inflammatory bowel disease identified with help ...</a></td><td>280 👍</td><td>99 💬</td></tr>
+<tr><td>9.</td><td><a href='https://astral.sh/blog/ty-1.0'>Ty 1.0: Fast Python type checker and language server</a></td><td>605 👍</td><td>138 💬</td></tr>
+<tr><td>10.</td><td><a href='https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/'>Michael Levin's "Platonic Space Hypothesis" aims to explain emergen...</a></td><td>210 👍</td><td>141 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>02 Dec 2026, 03:38 UTC</b> · Data from Hacker News</sub>
+<b>02 Dec 2026, 11:03 UTC</b>
 
 ---
 
