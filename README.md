@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/'>NSA advises immediate transition to post-quantum cryptography</a></td><td>2132 👍</td><td>1053 💬</td></tr>
-<tr><td>2.</td><td><a href='https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html'>Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and s...</a></td><td>728 👍</td><td>155 💬</td></tr>
-<tr><td>3.</td><td><a href='https://words.filippo.io/nsa-advisory/'>What to Make of the NSA Advisory</a></td><td>837 👍</td><td>232 💬</td></tr>
-<tr><td>4.</td><td><a href='https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/'>Agent harnesses need their eBPF</a></td><td>118 👍</td><td>28 💬</td></tr>
-<tr><td>5.</td><td><a href='https://riddle.press/the-e-ink-computing-challenge/'>The E-ink Computing Challenge</a></td><td>142 👍</td><td>54 💬</td></tr>
-<tr><td>6.</td><td><a href='https://marcarea.com/weblog/2026/11/04/ai-and-me'>The end of freelance web development</a></td><td>476 👍</td><td>409 💬</td></tr>
-<tr><td>7.</td><td><a href='https://openai.com/index/joint-statement-post-quantum-cryptography/'>Joint statement on transition to post-quantum cryptography</a></td><td>273 👍</td><td>196 💬</td></tr>
-<tr><td>8.</td><td><a href='https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880'>Nvidia partners with SpaceX to launch datacenters into space</a></td><td>437 👍</td><td>1210 💬</td></tr>
-<tr><td>9.</td><td><a href='https://jiga.io/about-us/'>Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing...</a></td><td>1 👍</td><td>0 💬</td></tr>
-<tr><td>10.</td><td><a href='https://www.htmhell.dev/adventcalendar/2026/1/'>HTML esoterica – en-GB vs. en_GB</a></td><td>42 👍</td><td>6 💬</td></tr>
+<tr><td>1.</td><td><a href='https://www.science.org/content/blog-post/stop-it-just-stop-it'>Stop It. Just Stop It</a></td><td>711 👍</td><td>344 💬</td></tr>
+<tr><td>2.</td><td><a href='https://blog.cloudflare.com/project-quantum-leap/'>Cloudflare will be fully post-quantum in 2027</a></td><td>308 👍</td><td>166 💬</td></tr>
+<tr><td>3.</td><td><a href='https://www.grilled.media/feed-a-bee/'>Bayer's 'Feed a Bee' campaign was used to fight bee protections</a></td><td>36 👍</td><td>16 💬</td></tr>
+<tr><td>4.</td><td><a href='https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/'>NSA advises immediate transition to post-quantum cryptography</a></td><td>2509 👍</td><td>1206 💬</td></tr>
+<tr><td>5.</td><td><a href='https://ai-killchain.airwars.org'>Anatomy of an AI Kill Chain</a></td><td>367 👍</td><td>270 💬</td></tr>
+<tr><td>6.</td><td><a href='https://ruxytrace.com/research/thought-transfer/'>Transferring Human Thoughts into Qwen</a></td><td>43 👍</td><td>12 💬</td></tr>
+<tr><td>7.</td><td><a href='https://github.com/welcome-to-the-sunny-side/misa77/tree/main'>Show HN: misa77 – Up to 3x faster decompression than zstd, with bet...</a></td><td>141 👍</td><td>43 💬</td></tr>
+<tr><td>8.</td><td><a href='https://playground.archlang.uk/'>Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF</a></td><td>25 👍</td><td>6 💬</td></tr>
+<tr><td>9.</td><td><a href='https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html'>Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and s...</a></td><td>916 👍</td><td>204 💬</td></tr>
+<tr><td>10.</td><td><a href='https://formalverification.fail/'>What formal verification is in reality</a></td><td>16 👍</td><td>5 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>03 Dec 2026, 08:19 UTC</b> · Data from Hacker News</sub>
+<b>03 Dec 2026, 15:11 UTC</b>
 
 ---
 
