@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://www.gotpqc.com'>Got PQC?</a></td><td>97 👍</td><td>50 💬</td></tr>
-<tr><td>2.</td><td><a href='https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html'>How I almost found the eMudhra d=4 Private Key</a></td><td>247 👍</td><td>44 💬</td></tr>
-<tr><td>3.</td><td><a href='https://www.timdbg.com/posts/dbgos-actor-model/'>An OS with no threads: The Actor Model</a></td><td>184 👍</td><td>81 💬</td></tr>
-<tr><td>4.</td><td><a href='https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/'>Google sent me to collections: GCP's 20-min AI alert fired 10h late...</a></td><td>187 👍</td><td>82 💬</td></tr>
-<tr><td>5.</td><td><a href='https://blog.google/security/keeping-https-connections-safe-in-chrome/'>Keeping HTTPS Connections Safe in Chrome</a></td><td>396 👍</td><td>216 💬</td></tr>
-<tr><td>6.</td><td><a href='https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html'>Examining a vintage RAM chip, I find a counterfeit with a different...</a></td><td>14 👍</td><td>1 💬</td></tr>
-<tr><td>7.</td><td><a href='https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/'>US banks are sharing Social Security numbers with advertising giant...</a></td><td>135 👍</td><td>47 💬</td></tr>
-<tr><td>8.</td><td><a href='https://tornikeo.com/avoiding-embarrassment/'>Avoiding embarrassment is getting expensive</a></td><td>267 👍</td><td>174 💬</td></tr>
-<tr><td>9.</td><td><a href='https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off'>Fears over OpenAI missing revenue targets prompt tech sell-off</a></td><td>44 👍</td><td>11 💬</td></tr>
-<tr><td>10.</td><td><a href='https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html'>How far behind are open-weight models?</a></td><td>748 👍</td><td>588 💬</td></tr>
+<tr><td>1.</td><td><a href='https://echo.ls/dots-cwc/'>My OpenAI Dot made a discovery without me asking</a></td><td>507 👍</td><td>209 💬</td></tr>
+<tr><td>2.</td><td><a href='https://bspicesim.com/'>BetterSPICE is a free, open-source SPICE circuit simulator</a></td><td>70 👍</td><td>24 💬</td></tr>
+<tr><td>3.</td><td><a href='https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f'>What broke when I enabled PQC for Git and SSH</a></td><td>76 👍</td><td>23 💬</td></tr>
+<tr><td>4.</td><td><a href='https://an.dywa.ng/ecc.html'>Did AI rediscover a cryptographic attack NSA had known since 2015?</a></td><td>869 👍</td><td>599 💬</td></tr>
+<tr><td>5.</td><td><a href='https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf'>OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]</a></td><td>179 👍</td><td>102 💬</td></tr>
+<tr><td>6.</td><td><a href='https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/'>OpenAI's matrix multiplication paper solved a harder problem in com...</a></td><td>173 👍</td><td>25 💬</td></tr>
+<tr><td>7.</td><td><a href='https://andonlabs.com/evals/mmm-bench'>Make Me a Million-Bench: a benchmark where AIs build companies in t...</a></td><td>74 👍</td><td>54 💬</td></tr>
+<tr><td>8.</td><td><a href='https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys'>How to find and upgrade SSH and PGP keys using P‑256, ED25519, and ...</a></td><td>234 👍</td><td>94 💬</td></tr>
+<tr><td>9.</td><td><a href='https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems'>Google Play Integrity locks out alternative operating systems</a></td><td>10 👍</td><td>0 💬</td></tr>
+<tr><td>10.</td><td><a href='https://tinybrowser.ericc.ch/'>Tinybrowser: A browser running directly in the browser</a></td><td>98 👍</td><td>43 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>04 Dec 2026, 15:24 UTC</b> · Data from Hacker News</sub>
+<b>05 Dec 2026, 08:11 UTC</b>
 
 ---
 
