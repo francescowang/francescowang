@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://tornikeo.com/your-attention-costs-100k/'>Attention Costs $100k</a></td><td>645 👍</td><td>298 💬</td></tr>
-<tr><td>2.</td><td><a href='https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8'>OpenSSH: "switch default key type generated to ECDSA NISTP384"</a></td><td>154 👍</td><td>64 💬</td></tr>
-<tr><td>3.</td><td><a href='https://calmatters.digitaldemocracy.org/bills/b-29278'>California to require businesses to provide customers with human su...</a></td><td>364 👍</td><td>210 💬</td></tr>
-<tr><td>4.</td><td><a href='https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems'>Google Play Integrity locks out alternative operating systems</a></td><td>519 👍</td><td>233 💬</td></tr>
-<tr><td>5.</td><td><a href='https://www.vulncheck.com/blog/openemr-under-siege'>OpenEMR Electronic Health Record Platform Under Siege</a></td><td>47 👍</td><td>3 💬</td></tr>
-<tr><td>6.</td><td><a href='https://echo.ls/dots-cwc/'>My OpenAI Dot made a discovery without me asking</a></td><td>740 👍</td><td>368 💬</td></tr>
-<tr><td>7.</td><td><a href='https://github.com/openai/mcpfs'>OpenAI mcpfs: MCP Filesystem Tools</a></td><td>26 👍</td><td>11 💬</td></tr>
-<tr><td>8.</td><td><a href='https://bernsteinbear.com/blog/ssa-bytecode/'>SSA from Bytecode: Imperative Pearl</a></td><td>7 👍</td><td>0 💬</td></tr>
-<tr><td>9.</td><td><a href='https://github.com/microtun/microtun-boot'>Show HN: Post-quantum secure boot for the ESP32 and Pico 2</a></td><td>27 👍</td><td>8 💬</td></tr>
-<tr><td>10.</td><td><a href='https://github.com/eslint/eslint/discussions/21626'>Why not rewrite ESLint in Rust?</a></td><td>94 👍</td><td>90 💬</td></tr>
+<tr><td>1.</td><td><a href='https://www.anthropic.com/news/joint-statement-cryptography'>Joint statement from Anthropic and OpenAI on recent advances in cry...</a></td><td>532 👍</td><td>438 💬</td></tr>
+<tr><td>2.</td><td><a href='https://dreamstation.systems/personal/dkimdebian.html'>DKIM was introduced at a unlucky time; or, happy 20 years of CVE-20...</a></td><td>76 👍</td><td>9 💬</td></tr>
+<tr><td>3.</td><td><a href='https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8'>OpenSSH: "switch default key type generated to ECDSA NISTP384"</a></td><td>454 👍</td><td>227 💬</td></tr>
+<tr><td>4.</td><td><a href='https://mistral.ai/products/vibe/'>Mistral Vibe: The coding agent for chonky codebases</a></td><td>212 👍</td><td>74 💬</td></tr>
+<tr><td>5.</td><td><a href='https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems'>Google Play Integrity locks out alternative operating systems</a></td><td>712 👍</td><td>349 💬</td></tr>
+<tr><td>6.</td><td><a href='https://www.int08h.com/post/how-cooked-are-your-keys/'>Yes, P-256 is probably cooked</a></td><td>72 👍</td><td>28 💬</td></tr>
+<tr><td>7.</td><td><a href='https://github.com/eslint/eslint/discussions/21626'>Why not rewrite ESLint in Rust?</a></td><td>179 👍</td><td>177 💬</td></tr>
+<tr><td>8.</td><td><a href='https://journals.sagepub.com/doi/10.1177/10949968261487442'>AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerabilit...</a></td><td>80 👍</td><td>26 💬</td></tr>
+<tr><td>9.</td><td><a href='https://rlvrbook.com/'>Reinforcement Learning from Verifiable Rewards (eBook)</a></td><td>83 👍</td><td>6 💬</td></tr>
+<tr><td>10.</td><td><a href='https://www.vulncheck.com/blog/openemr-under-siege'>OpenEMR Electronic Health Record Platform Under Siege</a></td><td>106 👍</td><td>36 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>05 Dec 2026, 15:57 UTC</b> · Data from Hacker News</sub>
+<b>05 Dec 2026, 20:46 UTC</b>
 
 ---
 
