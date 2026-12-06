@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://www.potluria.com/blog/local-models-are-good-enough-now'>Local models are good enough now</a></td><td>210 👍</td><td>138 💬</td></tr>
-<tr><td>2.</td><td><a href='https://matthewleighton.substack.com/p/how-hot-are-mitochondria'>How Hot Are Mitochondria?</a></td><td>146 👍</td><td>36 💬</td></tr>
-<tr><td>3.</td><td><a href='https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb'>LLM UI Smells and How to Avoid Them</a></td><td>171 👍</td><td>85 💬</td></tr>
-<tr><td>4.</td><td><a href='https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94'>OpenSSH adds support for composite ML-DSA 87 / ECDSA p384</a></td><td>315 👍</td><td>89 💬</td></tr>
-<tr><td>5.</td><td><a href='https://www.anthropic.com/news/joint-statement-cryptography'>Joint statement from Anthropic and OpenAI on recent advances in cry...</a></td><td>1189 👍</td><td>782 💬</td></tr>
-<tr><td>6.</td><td><a href='https://www.sciencefocus.com/news/snakes-cartwheel-footage'>Snakes can cartwheel, hilarious new slow-motion footage shows</a></td><td>301 👍</td><td>57 💬</td></tr>
-<tr><td>7.</td><td><a href='https://microsoft.ai/news/mai-transcribe-2-5/'>MAI Transcribe 2.5: The new frontier of speech recognition</a></td><td>327 👍</td><td>108 💬</td></tr>
-<tr><td>8.</td><td><a href='https://analogue.press/p/an-antikythera-field-trip'>An Antikythera Field Trip</a></td><td>27 👍</td><td>5 💬</td></tr>
-<tr><td>9.</td><td><a href='https://00f.net/2026/12/04/minisign2/'>Minisign 2 Is Here</a></td><td>147 👍</td><td>18 💬</td></tr>
-<tr><td>10.</td><td><a href='https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/'>Making It Easier to Build and Ship Games on Xbox</a></td><td>11 👍</td><td>3 💬</td></tr>
+<tr><td>1.</td><td><a href='https://hy.tencent.ai/research/hymath?langVersion=en'>Making Open-Source Models Reliable Research Assistants for Mathemat...</a></td><td>612 👍</td><td>230 💬</td></tr>
+<tr><td>2.</td><td><a href='https://www.dogatekin.com/blog/zurich-cryptogram/'>Cracking the cryptogram in a Zürich law firm's window</a></td><td>273 👍</td><td>46 💬</td></tr>
+<tr><td>3.</td><td><a href='https://ecdlp.live/'>How fast can you break an elliptic curve?</a></td><td>132 👍</td><td>34 💬</td></tr>
+<tr><td>4.</td><td><a href='https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html'>I Randomly Started Caring About Coconut Water</a></td><td>158 👍</td><td>96 💬</td></tr>
+<tr><td>5.</td><td><a href='https://blog.everstrike.io/mt-gox-repayment-timeline/'>Mt. Gox still hasn't finished paying creditors, 12 years on</a></td><td>175 👍</td><td>103 💬</td></tr>
+<tr><td>6.</td><td><a href='https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb'>LLM UI Smells and How to Avoid Them</a></td><td>479 👍</td><td>216 💬</td></tr>
+<tr><td>7.</td><td><a href='https://issei.space/blog/kindle-paperwhite-5th-gen-2026/'>Using Kindle Paperwhite first gen (5th gen) in 2026</a></td><td>56 👍</td><td>38 💬</td></tr>
+<tr><td>8.</td><td><a href='https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/'>Mid-conversation system instructions in the Gemini API</a></td><td>64 👍</td><td>19 💬</td></tr>
+<tr><td>9.</td><td><a href='https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi'>Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI</a></td><td>28 👍</td><td>5 💬</td></tr>
+<tr><td>10.</td><td><a href='https://matthewleighton.substack.com/p/how-hot-are-mitochondria'>How Hot Are Mitochondria?</a></td><td>245 👍</td><td>92 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>06 Dec 2026, 15:59 UTC</b> · Data from Hacker News</sub>
+<b>06 Dec 2026, 20:47 UTC</b>
 
 ---
 
