@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://www.int08h.com/post/p-256-obituary/'>P-256, Workhorse Elliptic Curve, Dies at 29</a></td><td>140 👍</td><td>34 💬</td></tr>
-<tr><td>2.</td><td><a href='https://fig.blue/posts/they-are-vibecoding-in-the-field/'>They are vibecoding in the field</a></td><td>187 👍</td><td>125 💬</td></tr>
-<tr><td>3.</td><td><a href='https://cohere.com/blog/transcribe-2'>Cohere Transcribe 2: Open-Weight Speech Recognition – Cohere</a></td><td>25 👍</td><td>1 💬</td></tr>
-<tr><td>4.</td><td><a href='https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives'>GitHub needs collective moderation primitives</a></td><td>134 👍</td><td>56 💬</td></tr>
-<tr><td>5.</td><td><a href='https://www.githubstatus.com/incidents/53t083fsgv4t'>Disruption with GitHub Actions</a></td><td>26 👍</td><td>7 💬</td></tr>
-<tr><td>6.</td><td><a href='https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap'>Small acts of kindness matter more than you think (2023)</a></td><td>121 👍</td><td>62 💬</td></tr>
-<tr><td>7.</td><td><a href='https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/'>Critical Vulnerability Chain in TeamViewer Clients</a></td><td>477 👍</td><td>125 💬</td></tr>
-<tr><td>8.</td><td><a href='https://arxiv.org/abs/2612.07426'>Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residen...</a></td><td>125 👍</td><td>59 💬</td></tr>
-<tr><td>9.</td><td><a href='https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/'>Lawmakers Probe Data Security at ID Verification Firms</a></td><td>122 👍</td><td>49 💬</td></tr>
-<tr><td>10.</td><td><a href='https://github.com/xbox/cli/blob/main/docs/README.md'>Xbox CLI</a></td><td>55 👍</td><td>15 💬</td></tr>
+<tr><td>1.</td><td><a href='https://www.openwall.com/lists/oss-security/2026/12/07/3'>Unprivileged users can hijack TCP ports on Linux kernels since 4.11</a></td><td>401 👍</td><td>90 💬</td></tr>
+<tr><td>2.</td><td><a href='https://news.ycombinator.com/item?id=50798828'>Thank You HN: Six Years of Mathematics</a></td><td>676 👍</td><td>79 💬</td></tr>
+<tr><td>3.</td><td><a href='https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/'>21-year-old Linux kernel flaw enables firewall bypass via crafted I...</a></td><td>165 👍</td><td>43 💬</td></tr>
+<tr><td>4.</td><td><a href='https://cohere.com/blog/transcribe-2'>Cohere Transcribe 2: Open-Weight Speech Recognition</a></td><td>260 👍</td><td>90 💬</td></tr>
+<tr><td>5.</td><td><a href='https://davidbessis.substack.com/p/beyond-the-theorem-economy'>Beyond the Theorem Economy</a></td><td>49 👍</td><td>14 💬</td></tr>
+<tr><td>6.</td><td><a href='https://zhoujingyu.com/nedo/'>Neural Deformable Optimizer: a learned iterative solver for cloth s...</a></td><td>6 👍</td><td>0 💬</td></tr>
+<tr><td>7.</td><td><a href='https://news.ycombinator.com/item?id=50797973'>Ask HN: Is Learning a Waste of Time?</a></td><td>360 👍</td><td>344 💬</td></tr>
+<tr><td>8.</td><td><a href='https://fig.blue/posts/they-are-vibecoding-in-the-field/'>They are vibecoding in the field</a></td><td>451 👍</td><td>263 💬</td></tr>
+<tr><td>9.</td><td><a href='https://news.ycombinator.com/item?id=50796504'>Ask HN: Is AI "Skill" Irrelevant?</a></td><td>189 👍</td><td>170 💬</td></tr>
+<tr><td>10.</td><td><a href='https://github.com/FrickHazard/typescript-riemann-hypothesis'>Building a theorem prover in pure TypeScript Types and proving Riem...</a></td><td>27 👍</td><td>7 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>07 Dec 2026, 20:16 UTC</b> · Data from Hacker News</sub>
+<b>08 Dec 2026, 02:25 UTC</b>
 
 ---
 
