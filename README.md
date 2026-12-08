@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/'>Nano Banana 3</a></td><td>398 👍</td><td>206 💬</td></tr>
-<tr><td>2.</td><td><a href='https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations'>Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related D...</a></td><td>289 👍</td><td>109 💬</td></tr>
-<tr><td>3.</td><td><a href='https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844'>Security Update Regarding HashiCorp CI Systems</a></td><td>688 👍</td><td>269 💬</td></tr>
-<tr><td>4.</td><td><a href='https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end'>On Donald Knuth’s lecture “Claude and The Art of Computer Programming”</a></td><td>373 👍</td><td>268 💬</td></tr>
-<tr><td>5.</td><td><a href='https://openrouter.ai/state-of-ai/2026'>State of AI 2026 by OpenRouter</a></td><td>90 👍</td><td>32 💬</td></tr>
-<tr><td>6.</td><td><a href='https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/'>Copilot Fusion: #1 among coding agents, at one-third the cost</a></td><td>44 👍</td><td>18 💬</td></tr>
-<tr><td>7.</td><td><a href='https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/'>Updates to R2 Pricing in 2027</a></td><td>146 👍</td><td>69 💬</td></tr>
-<tr><td>8.</td><td><a href='https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en'>'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shut...</a></td><td>266 👍</td><td>179 💬</td></tr>
-<tr><td>9.</td><td><a href='https://news.ycombinator.com/item?id=50808749'>Ask HN: I'm Burned Out</a></td><td>319 👍</td><td>177 💬</td></tr>
-<tr><td>10.</td><td><a href='https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can'>Life has seven secrets but I can only remember one at a time</a></td><td>46 👍</td><td>7 💬</td></tr>
+<tr><td>1.</td><td><a href='https://www.science.org/content/blog-post/after-lead-detonation-iowa'>After the Lead Detonation in Iowa</a></td><td>217 👍</td><td>112 💬</td></tr>
+<tr><td>2.</td><td><a href='https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/'>Nano Banana 3</a></td><td>760 👍</td><td>377 💬</td></tr>
+<tr><td>3.</td><td><a href='https://www.nianticspatial.com/blog/vega'>Vega</a></td><td>238 👍</td><td>52 💬</td></tr>
+<tr><td>4.</td><td><a href='https://web.eecs.umich.edu/~paulgrub/essay.html'>Un cri de Cœur chiffré: restricting LLM usage for cryptography rese...</a></td><td>128 👍</td><td>30 💬</td></tr>
+<tr><td>5.</td><td><a href='https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end'>On Donald Knuth’s lecture “Claude and The Art of Computer Programming”</a></td><td>594 👍</td><td>449 💬</td></tr>
+<tr><td>6.</td><td><a href='https://openrouter.ai/state-of-ai/2026'>State of AI, 2026</a></td><td>264 👍</td><td>101 💬</td></tr>
+<tr><td>7.</td><td><a href='https://yalereview.org/article/charlie-tyson-new-autodidacts'>The New Autodidacts</a></td><td>82 👍</td><td>46 💬</td></tr>
+<tr><td>8.</td><td><a href='https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies'>Why did big pharmaceutical companies abandon antibiotics?</a></td><td>60 👍</td><td>49 💬</td></tr>
+<tr><td>9.</td><td><a href='https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can'>Life has seven secrets but I can only remember one at a time</a></td><td>166 👍</td><td>56 💬</td></tr>
+<tr><td>10.</td><td><a href='https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling'>What are OnlyFans creators really selling?</a></td><td>35 👍</td><td>64 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>08 Dec 2026, 19:07 UTC</b> · Data from Hacker News</sub>
+<b>08 Dec 2026, 23:41 UTC</b>
 
 ---
 
