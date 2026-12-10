@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://soghoian.net/blog/internet-needs-new-locks/'>The internet needs new locks. Don't let NSA pick them</a></td><td>429 👍</td><td>128 💬</td></tr>
-<tr><td>2.</td><td><a href='https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844'>HashiCorp has identified unauthorized access to HCP Terraform</a></td><td>278 👍</td><td>81 💬</td></tr>
-<tr><td>3.</td><td><a href='https://weightspacelabs.ai/theta/'>Theta – A foundation model trained on neural network weights directly</a></td><td>415 👍</td><td>151 💬</td></tr>
-<tr><td>4.</td><td><a href='https://openai.com/index/how-much-water-and-electricity-does-ai-use/'>How much water and electricity does AI use?</a></td><td>34 👍</td><td>22 💬</td></tr>
-<tr><td>5.</td><td><a href='https://elm-lang.org/news/proofs-for-free'>Proofs for Free</a></td><td>112 👍</td><td>33 💬</td></tr>
-<tr><td>6.</td><td><a href='https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394'>LibreOffice downloads and donations surge as Europe grows wary of U...</a></td><td>177 👍</td><td>44 💬</td></tr>
-<tr><td>7.</td><td><a href='https://zed.dev/blog/gpui-own-repository'>GPUI Has Its Own Repository</a></td><td>59 👍</td><td>12 💬</td></tr>
-<tr><td>8.</td><td><a href='https://twitter.com/i/trending/2130681329087906197'>Anthropic CEO Approved Torrenting Pirated Books for AI Training</a></td><td>215 👍</td><td>94 💬</td></tr>
-<tr><td>9.</td><td><a href='https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html'>Plants That Live Off Fungi</a></td><td>12 👍</td><td>1 💬</td></tr>
-<tr><td>10.</td><td><a href='https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds'>Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Se...</a></td><td>38 👍</td><td>23 💬</td></tr>
+<tr><td>1.</td><td><a href='https://soghoian.net/blog/internet-needs-new-locks/'>The internet needs new locks. Don't let NSA pick them</a></td><td>821 👍</td><td>306 💬</td></tr>
+<tr><td>2.</td><td><a href='https://www.fortiguard.com/psirt/FG-IR-26-290'>Fortinet confirms FortiManager auth bypass exploited in the wild (C...</a></td><td>64 👍</td><td>10 💬</td></tr>
+<tr><td>3.</td><td><a href='https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW'>Cisco Secure Email Gateway: unauthenticated root RCE under active e...</a></td><td>92 👍</td><td>44 💬</td></tr>
+<tr><td>4.</td><td><a href='https://github.com/facebookresearch/universal-brain'>Meta's Universal Brain Model: one encoder for five brain devices, 1...</a></td><td>17 👍</td><td>5 💬</td></tr>
+<tr><td>5.</td><td><a href='https://olo-desktop.com/'>Olo – A whole desktop for Linux, in the spirit of BeOS</a></td><td>261 👍</td><td>144 💬</td></tr>
+<tr><td>6.</td><td><a href='https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/'>After Oakland installed classroom air purifiers, kids missed less s...</a></td><td>429 👍</td><td>226 💬</td></tr>
+<tr><td>7.</td><td><a href='https://weightspacelabs.ai/theta/'>Theta – A foundation model trained on neural network weights directly</a></td><td>501 👍</td><td>167 💬</td></tr>
+<tr><td>8.</td><td><a href='https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce'>.NET Framework flaw lets unauthenticated attackers run code</a></td><td>121 👍</td><td>46 💬</td></tr>
+<tr><td>9.</td><td><a href='https://claude.com/resources/articles/explore-artifacts'>Anthropic announces Explore, a Claude artifacts app store</a></td><td>75 👍</td><td>51 💬</td></tr>
+<tr><td>10.</td><td><a href='https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea'>Ancient islanders ferried wallabies across the open sea</a></td><td>10 👍</td><td>0 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>09 Dec 2026, 21:46 UTC</b> · Data from Hacker News</sub>
+<b>10 Dec 2026, 03:26 UTC</b>
 
 ---
 
