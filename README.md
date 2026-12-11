@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/'>GitLab pushes a prompt injection to every instance</a></td><td>306 👍</td><td>171 💬</td></tr>
-<tr><td>2.</td><td><a href='https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/'>Gemini Transcribe 1</a></td><td>369 👍</td><td>213 💬</td></tr>
-<tr><td>3.</td><td><a href='https://nickalexander.org/attention-really-is-all-you-need.html'>Attention really is all you need</a></td><td>222 👍</td><td>95 💬</td></tr>
-<tr><td>4.</td><td><a href='https://jetgirl.art/bring-back-netbooks-please/'>Bring back netbooks please</a></td><td>84 👍</td><td>94 💬</td></tr>
-<tr><td>5.</td><td><a href='https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot'>Visualizing code helps a lot</a></td><td>97 👍</td><td>45 💬</td></tr>
-<tr><td>6.</td><td><a href='https://www.ff.bio/ui/evangelion'>Evangelion UI</a></td><td>139 👍</td><td>32 💬</td></tr>
-<tr><td>7.</td><td><a href='https://github.com/QwenLM/Qwen-SVG'>Qwen-SVG</a></td><td>609 👍</td><td>85 💬</td></tr>
-<tr><td>8.</td><td><a href='https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/'>Grafana introduces open-weight models for Observability</a></td><td>120 👍</td><td>9 💬</td></tr>
-<tr><td>9.</td><td><a href='https://wiki.tcl-lang.org/page/MyTcl+2'>MyTcl Is a Tcl/Tk IDE</a></td><td>72 👍</td><td>18 💬</td></tr>
-<tr><td>10.</td><td><a href='https://thanosapollo.org/posts/romacs-intro/'>Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded</a></td><td>16 👍</td><td>1 💬</td></tr>
+<tr><td>1.</td><td><a href='https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html'>Is your son an open source AI hacker?</a></td><td>66 👍</td><td>12 💬</td></tr>
+<tr><td>2.</td><td><a href='https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/'>GitLab pushes a prompt injection to every instance</a></td><td>540 👍</td><td>298 💬</td></tr>
+<tr><td>3.</td><td><a href='https://alignment.anthropic.com/2026/pretraining-misalignment/'>Pretraining data can play a large role in misalignment</a></td><td>109 👍</td><td>83 💬</td></tr>
+<tr><td>4.</td><td><a href='https://jetgirl.art/bring-back-netbooks-please/'>Bring back netbooks please</a></td><td>303 👍</td><td>327 💬</td></tr>
+<tr><td>5.</td><td><a href='https://www.ff.bio/ui/evangelion'>Evangelion UI</a></td><td>501 👍</td><td>108 💬</td></tr>
+<tr><td>6.</td><td><a href='https://twitter.com/franzbruckhoff/status/2130839147124519241'>US govt and frontier AI labs plotting to quickly kill off open-weig...</a></td><td>347 👍</td><td>151 💬</td></tr>
+<tr><td>7.</td><td><a href='https://nickalexander.org/attention-really-is-all-you-need.html'>Attention really is all you need</a></td><td>467 👍</td><td>171 💬</td></tr>
+<tr><td>8.</td><td><a href='https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/'>Gemini Transcribe 1</a></td><td>471 👍</td><td>256 💬</td></tr>
+<tr><td>9.</td><td><a href='https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html'>Breaking HDCP 2.x – Part 1: Keys in the Firmware</a></td><td>124 👍</td><td>52 💬</td></tr>
+<tr><td>10.</td><td><a href='https://thanosapollo.org/posts/romacs-intro/'>Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded</a></td><td>182 👍</td><td>97 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>10 Dec 2026, 23:35 UTC</b> · Data from Hacker News</sub>
+<b>11 Dec 2026, 06:01 UTC</b>
 
 ---
 
