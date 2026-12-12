@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://openai.com/index/introducing-gpt-6-3-astra/'>GPT-6.3 Astra</a></td><td>975 👍</td><td>551 💬</td></tr>
-<tr><td>2.</td><td><a href='https://github.com/jart/cosmopolitan/releases/tag/5.0.0'>Cosmopolitan v5.0</a></td><td>36 👍</td><td>3 💬</td></tr>
-<tr><td>3.</td><td><a href='https://portablemarkdown.com'>Portable Markdown – A PDF Alternative</a></td><td>113 👍</td><td>53 💬</td></tr>
-<tr><td>4.</td><td><a href='https://simedw.com/2026/12/10/skiva-retro-console/'>Show HN: I built a retro game console for my kids</a></td><td>45 👍</td><td>9 💬</td></tr>
-<tr><td>5.</td><td><a href='https://jank-lang.org/blog/2026-12-11-clojurenative/'>Jank is being renamed to ClojureNative</a></td><td>247 👍</td><td>50 💬</td></tr>
-<tr><td>6.</td><td><a href='https://posthog.com/blog/posthog-attack-dec-2026'>PostHog got attacked and what we're doing about it</a></td><td>34 👍</td><td>15 💬</td></tr>
-<tr><td>7.</td><td><a href='https://openface.co/'>OpenFace – A permanent archive for open-source AI models</a></td><td>847 👍</td><td>171 💬</td></tr>
-<tr><td>8.</td><td><a href='https://moreisdifferent.blog/p/detecting-random-number-generator'>Detecting unreported random number generation in scientific papers</a></td><td>43 👍</td><td>4 💬</td></tr>
-<tr><td>9.</td><td><a href='https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence'>GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost ...</a></td><td>152 👍</td><td>57 💬</td></tr>
-<tr><td>10.</td><td><a href='https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/'>MSNightmare, researcher who disclosed 14 Windows zero days, reporte...</a></td><td>448 👍</td><td>225 💬</td></tr>
+<tr><td>1.</td><td><a href='https://openai.com/index/introducing-gpt-6-3-astra/'>GPT-6.3 Astra</a></td><td>1298 👍</td><td>725 💬</td></tr>
+<tr><td>2.</td><td><a href='https://github.com/jart/cosmopolitan/releases/tag/5.0.0'>Cosmopolitan v5.0</a></td><td>217 👍</td><td>47 💬</td></tr>
+<tr><td>3.</td><td><a href='https://portablemarkdown.com'>Portable Markdown – A PDF Alternative</a></td><td>309 👍</td><td>138 💬</td></tr>
+<tr><td>4.</td><td><a href='https://simedw.com/2026/12/10/skiva-retro-console/'>Show HN: I built a retro game console for my kids</a></td><td>184 👍</td><td>44 💬</td></tr>
+<tr><td>5.</td><td><a href='https://moreisdifferent.blog/p/detecting-random-number-generator'>Detecting unreported random number generation in scientific papers</a></td><td>233 👍</td><td>35 💬</td></tr>
+<tr><td>6.</td><td><a href='https://asteriskmag.com/issues/15/how-diplomats-see-the-world'>How Diplomats See the World</a></td><td>113 👍</td><td>29 💬</td></tr>
+<tr><td>7.</td><td><a href='https://jank-lang.org/blog/2026-12-11-clojurenative/'>Jank is being renamed to ClojureNative</a></td><td>344 👍</td><td>65 💬</td></tr>
+<tr><td>8.</td><td><a href='https://developers.googleblog.com/whats-new-in-tensorflow-222/'>TensorFlow Enters Maintenance Mode</a></td><td>68 👍</td><td>11 💬</td></tr>
+<tr><td>9.</td><td><a href='https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/'>A kind thing more people should do</a></td><td>159 👍</td><td>44 💬</td></tr>
+<tr><td>10.</td><td><a href='https://eraofai.org/'>Show HN: AI Era: an open timeline of artificial intelligence since ...</a></td><td>37 👍</td><td>14 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>11 Dec 2026, 23:57 UTC</b> · Data from Hacker News</sub>
+<b>12 Dec 2026, 05:59 UTC</b>
 
 ---
 
