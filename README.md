@@ -5,7 +5,7 @@
 
 <!-- LIVE CLOCK -->
 <p>
-<img src="https://img.shields.io/badge/📅_Today-Friday, 11 December 2026-58a6ff?style=for-the-badge&labelColor=0d1117" />
+<img src="https://img.shields.io/badge/📅_Today-Saturday, 12 December 2026-58a6ff?style=for-the-badge&labelColor=0d1117" />
 <img src="https://img.shields.io/badge/☕_Visitors-welcome-f78166?style=for-the-badge&labelColor=0d1117" />
 </p>
 
@@ -131,12 +131,12 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>🌬️ Wind</th>
 <th>☁️ Conditions</th>
 </tr>
-<tr><td>🇬🇧 <b>London</b></td><td>8.3°C</td><td>98%</td><td>7.6 km/h</td><td>☁️ Overcast</td></tr>
-<tr><td>🇫🇷 <b>Paris</b></td><td>7.1°C</td><td>83%</td><td>8.6 km/h</td><td>🌧️ Light rain</td></tr>
-<tr><td>🇮🇹 <b>Milan</b></td><td>4.4°C</td><td>69%</td><td>8.3 km/h</td><td>☀️ Clear sky</td></tr>
-<tr><td>🇩🇪 <b>Berlin</b></td><td>2.9°C</td><td>84%</td><td>14.8 km/h</td><td>🌧️ Light rain</td></tr>
-<tr><td>🇷🇺 <b>Moscow</b></td><td>-6.1°C</td><td>90%</td><td>11.3 km/h</td><td>🌨️ Light snow</td></tr>
-<tr><td>🇳🇱 <b>Amsterdam</b></td><td>5.2°C</td><td>82%</td><td>14.4 km/h</td><td>☁️ Overcast</td></tr>
+<tr><td>🇬🇧 <b>London</b></td><td>10.4°C</td><td>95%</td><td>12.6 km/h</td><td>☁️ Overcast</td></tr>
+<tr><td>🇫🇷 <b>Paris</b></td><td>8.9°C</td><td>93%</td><td>7.7 km/h</td><td>☁️ Overcast</td></tr>
+<tr><td>🇮🇹 <b>Milan</b></td><td>1.3°C</td><td>83%</td><td>3.6 km/h</td><td>🌤️ Mainly clear</td></tr>
+<tr><td>🇩🇪 <b>Berlin</b></td><td>-0.6°C</td><td>81%</td><td>6.3 km/h</td><td>☁️ Overcast</td></tr>
+<tr><td>🇷🇺 <b>Moscow</b></td><td>-5.6°C</td><td>91%</td><td>7.7 km/h</td><td>🌨️ Light snow</td></tr>
+<tr><td>🇳🇱 <b>Amsterdam</b></td><td>5.6°C</td><td>92%</td><td>22.3 km/h</td><td>🌦️ Light drizzle</td></tr>
 </table>
 
 </details>
@@ -152,13 +152,13 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>🌬️ Wind</th>
 <th>☁️ Conditions</th>
 </tr>
-<tr><td>🇨🇳 <b>Beijing</b></td><td colspan='4'>Data unavailable</td></tr>
-<tr><td>🇯🇵 <b>Tokyo</b></td><td>7.0°C</td><td>88%</td><td>2.6 km/h</td><td>☀️ Clear sky</td></tr>
-<tr><td>🇦🇪 <b>Dubai</b></td><td>23.1°C</td><td>55%</td><td>5.8 km/h</td><td>☀️ Clear sky</td></tr>
-<tr><td>🇭🇰 <b>Hong Kong</b></td><td>20.7°C</td><td>95%</td><td>21.2 km/h</td><td>🌦️ Drizzle</td></tr>
-<tr><td>🇸🇬 <b>Singapore</b></td><td>23.9°C</td><td>100%</td><td>3.1 km/h</td><td>🌦️ Light drizzle</td></tr>
-<tr><td>🇹🇭 <b>Bangkok</b></td><td colspan='4'>Data unavailable</td></tr>
-<tr><td>🇰🇷 <b>Seoul</b></td><td>0.6°C</td><td>55%</td><td>3.9 km/h</td><td>🌤️ Mainly clear</td></tr>
+<tr><td>🇨🇳 <b>Beijing</b></td><td>-6.6°C</td><td>88%</td><td>4.7 km/h</td><td>⛅ Partly cloudy</td></tr>
+<tr><td>🇯🇵 <b>Tokyo</b></td><td>5.8°C</td><td>86%</td><td>4.0 km/h</td><td>🌤️ Mainly clear</td></tr>
+<tr><td>🇦🇪 <b>Dubai</b></td><td>19.8°C</td><td>74%</td><td>5.6 km/h</td><td>☀️ Clear sky</td></tr>
+<tr><td>🇭🇰 <b>Hong Kong</b></td><td>21.5°C</td><td>97%</td><td>14.5 km/h</td><td>🌦️ Drizzle</td></tr>
+<tr><td>🇸🇬 <b>Singapore</b></td><td colspan='4'>Data unavailable</td></tr>
+<tr><td>🇹🇭 <b>Bangkok</b></td><td>26.8°C</td><td>92%</td><td>1.9 km/h</td><td>☀️ Clear sky</td></tr>
+<tr><td>🇰🇷 <b>Seoul</b></td><td>0.3°C</td><td>68%</td><td>3.4 km/h</td><td>🌤️ Mainly clear</td></tr>
 </table>
 
 </details>
@@ -174,10 +174,10 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>🌬️ Wind</th>
 <th>☁️ Conditions</th>
 </tr>
-<tr><td>🇺🇸 <b>New York</b></td><td>8.6°C</td><td>36%</td><td>12.0 km/h</td><td>☀️ Clear sky</td></tr>
-<tr><td>🇺🇸 <b>Los Angeles</b></td><td>16.0°C</td><td>57%</td><td>5.2 km/h</td><td>🌤️ Mainly clear</td></tr>
-<tr><td>🇨🇦 <b>Toronto</b></td><td>5.7°C</td><td>74%</td><td>9.9 km/h</td><td>🌤️ Mainly clear</td></tr>
-<tr><td>🇲🇽 <b>Mexico City</b></td><td>19.5°C</td><td>42%</td><td>3.2 km/h</td><td>☀️ Clear sky</td></tr>
+<tr><td>🇺🇸 <b>New York</b></td><td>6.9°C</td><td>44%</td><td>6.9 km/h</td><td>🌤️ Mainly clear</td></tr>
+<tr><td>🇺🇸 <b>Los Angeles</b></td><td>20.0°C</td><td>37%</td><td>3.2 km/h</td><td>☀️ Clear sky</td></tr>
+<tr><td>🇨🇦 <b>Toronto</b></td><td>4.7°C</td><td>70%</td><td>11.4 km/h</td><td>☀️ Clear sky</td></tr>
+<tr><td>🇲🇽 <b>Mexico City</b></td><td colspan='4'>Data unavailable</td></tr>
 </table>
 
 </details>
@@ -193,9 +193,9 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>🌬️ Wind</th>
 <th>☁️ Conditions</th>
 </tr>
-<tr><td>🇧🇷 <b>São Paulo</b></td><td>26.6°C</td><td>65%</td><td>8.8 km/h</td><td>🌦️ Light drizzle</td></tr>
-<tr><td>🇦🇷 <b>Buenos Aires</b></td><td>28.2°C</td><td>46%</td><td>18.5 km/h</td><td>🌤️ Mainly clear</td></tr>
-<tr><td>🇵🇪 <b>Lima</b></td><td colspan='4'>Data unavailable</td></tr>
+<tr><td>🇧🇷 <b>São Paulo</b></td><td colspan='4'>Data unavailable</td></tr>
+<tr><td>🇦🇷 <b>Buenos Aires</b></td><td>26.1°C</td><td>69%</td><td>16.2 km/h</td><td>☁️ Overcast</td></tr>
+<tr><td>🇵🇪 <b>Lima</b></td><td>26.1°C</td><td>75%</td><td>14.8 km/h</td><td>🌤️ Mainly clear</td></tr>
 </table>
 
 </details>
@@ -211,9 +211,9 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>🌬️ Wind</th>
 <th>☁️ Conditions</th>
 </tr>
-<tr><td>🇿🇦 <b>Cape Town</b></td><td>19.7°C</td><td>69%</td><td>9.9 km/h</td><td>☁️ Overcast</td></tr>
-<tr><td>🇪🇬 <b>Cairo</b></td><td>16.0°C</td><td>40%</td><td>1.1 km/h</td><td>☀️ Clear sky</td></tr>
-<tr><td>🇳🇬 <b>Lagos</b></td><td>28.7°C</td><td>80%</td><td>10.0 km/h</td><td>☀️ Clear sky</td></tr>
+<tr><td>🇿🇦 <b>Cape Town</b></td><td colspan='4'>Data unavailable</td></tr>
+<tr><td>🇪🇬 <b>Cairo</b></td><td colspan='4'>Data unavailable</td></tr>
+<tr><td>🇳🇬 <b>Lagos</b></td><td>28.0°C</td><td>89%</td><td>8.3 km/h</td><td>☀️ Clear sky</td></tr>
 </table>
 
 </details>
@@ -229,15 +229,15 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>🌬️ Wind</th>
 <th>☁️ Conditions</th>
 </tr>
-<tr><td>🇦🇺 <b>Sydney</b></td><td>22.6°C</td><td>95%</td><td>3.7 km/h</td><td>🌤️ Mainly clear</td></tr>
-<tr><td>🇦🇺 <b>Melbourne</b></td><td>21.0°C</td><td>64%</td><td>3.0 km/h</td><td>⛅ Partly cloudy</td></tr>
+<tr><td>🇦🇺 <b>Sydney</b></td><td>28.4°C</td><td>64%</td><td>6.0 km/h</td><td>☀️ Clear sky</td></tr>
+<tr><td>🇦🇺 <b>Melbourne</b></td><td colspan='4'>Data unavailable</td></tr>
 <tr><td>🇳🇿 <b>Auckland</b></td><td colspan='4'>Data unavailable</td></tr>
 </table>
 
 </details>
 <!-- WEATHER END -->
 
-<sub>🕐 Last weather update: <b>12 Dec 2026, 17:42 UTC</b> · Data from OpenWeatherMap</sub>
+<sub>🕐 Last weather update: <b>12 Dec 2026, 22:45 UTC</b> · Data from OpenWeatherMap</sub>
 
 ---
 
@@ -254,15 +254,15 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>📊 % Change</th>
 <th>📅 As Of</th>
 </tr>
-<tr><td><b>VUAG.L</b></td><td>106.86</td><td>🟢 +0.06</td><td>+0.06%</td><td>12 Dec 2026, 09:38 UTC</td></tr>
-<tr><td><b>VWRL.L</b></td><td>133.12</td><td>🔴 -0.04</td><td>-0.03%</td><td>12 Dec 2026, 09:38 UTC</td></tr>
-<tr><td><b>SPY</b></td><td>705.29</td><td>🟢 +3.67</td><td>+0.52%</td><td>12 Dec 2026, 09:38 UTC</td></tr>
-<tr><td><b>QQQ</b></td><td>640.57</td><td>🟢 +12.06</td><td>+1.92%</td><td>12 Dec 2026, 09:38 UTC</td></tr>
-<tr><td><b>ARKK</b></td><td>69.29</td><td>🟢 +1.08</td><td>+1.58%</td><td>12 Dec 2026, 09:38 UTC</td></tr>
-<tr><td><b>VTI</b></td><td>348.38</td><td>🟢 +1.17</td><td>+0.34%</td><td>12 Dec 2026, 09:38 UTC</td></tr>
+<tr><td><b>VUAG.L</b></td><td>106.86</td><td>🟢 +0.06</td><td>+0.06%</td><td>12 Dec 2026, 22:45 UTC</td></tr>
+<tr><td><b>VWRL.L</b></td><td>133.12</td><td>🔴 -0.04</td><td>-0.03%</td><td>12 Dec 2026, 22:45 UTC</td></tr>
+<tr><td><b>SPY</b></td><td>705.29</td><td>🟢 +3.67</td><td>+0.52%</td><td>12 Dec 2026, 22:45 UTC</td></tr>
+<tr><td><b>QQQ</b></td><td>640.57</td><td>🟢 +12.06</td><td>+1.92%</td><td>12 Dec 2026, 22:45 UTC</td></tr>
+<tr><td><b>ARKK</b></td><td>69.29</td><td>🟢 +1.08</td><td>+1.58%</td><td>12 Dec 2026, 22:45 UTC</td></tr>
+<tr><td><b>VTI</b></td><td>348.38</td><td>🟢 +1.17</td><td>+0.34%</td><td>12 Dec 2026, 22:45 UTC</td></tr>
 </table>
 
-<b>12 Dec 2026, 09:38 UTC</b> · Data from Yahoo Finance</sub>
+<sub>🕐 Last market update: <b>12 Dec 2026, 22:45 UTC</b> · Data from Yahoo Finance</sub>
 
 ---
 
@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://openai.com/index/introducing-gpt-6-3-astra/'>GPT-6.3 Astra</a></td><td>1298 👍</td><td>725 💬</td></tr>
-<tr><td>2.</td><td><a href='https://github.com/jart/cosmopolitan/releases/tag/5.0.0'>Cosmopolitan v5.0</a></td><td>217 👍</td><td>47 💬</td></tr>
-<tr><td>3.</td><td><a href='https://portablemarkdown.com'>Portable Markdown – A PDF Alternative</a></td><td>309 👍</td><td>138 💬</td></tr>
-<tr><td>4.</td><td><a href='https://simedw.com/2026/12/10/skiva-retro-console/'>Show HN: I built a retro game console for my kids</a></td><td>184 👍</td><td>44 💬</td></tr>
-<tr><td>5.</td><td><a href='https://moreisdifferent.blog/p/detecting-random-number-generator'>Detecting unreported random number generation in scientific papers</a></td><td>233 👍</td><td>35 💬</td></tr>
-<tr><td>6.</td><td><a href='https://asteriskmag.com/issues/15/how-diplomats-see-the-world'>How Diplomats See the World</a></td><td>113 👍</td><td>29 💬</td></tr>
-<tr><td>7.</td><td><a href='https://jank-lang.org/blog/2026-12-11-clojurenative/'>Jank is being renamed to ClojureNative</a></td><td>344 👍</td><td>65 💬</td></tr>
-<tr><td>8.</td><td><a href='https://developers.googleblog.com/whats-new-in-tensorflow-222/'>TensorFlow Enters Maintenance Mode</a></td><td>68 👍</td><td>11 💬</td></tr>
-<tr><td>9.</td><td><a href='https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/'>A kind thing more people should do</a></td><td>159 👍</td><td>44 💬</td></tr>
-<tr><td>10.</td><td><a href='https://eraofai.org/'>Show HN: AI Era: an open timeline of artificial intelligence since ...</a></td><td>37 👍</td><td>14 💬</td></tr>
+<tr><td>1.</td><td><a href='https://science.caseyhandmer.com/alzheimers/'>I found re-used images in Alzheimer's papers</a></td><td>98 👍</td><td>36 💬</td></tr>
+<tr><td>2.</td><td><a href='https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf'>The abc conjecture [pdf]</a></td><td>419 👍</td><td>415 💬</td></tr>
+<tr><td>3.</td><td><a href='https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf'>OpenAI claims a proof of Schanuel's conjecture [pdf]</a></td><td>73 👍</td><td>24 💬</td></tr>
+<tr><td>4.</td><td><a href='https://www.tunbury.org/2026/12/02/zinc-fpga/'>Zinc: An OCaml Bytecode CPU on FPGA</a></td><td>37 👍</td><td>0 💬</td></tr>
+<tr><td>5.</td><td><a href='https://github.com/McFredward/TableTop-Beamer'>TableTop-Beamer: Atmospheric projection mapping for tabletop board ...</a></td><td>220 👍</td><td>47 💬</td></tr>
+<tr><td>6.</td><td><a href='https://www.openwall.com/lists/oss-security/2026/12/12/5'>MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-au...</a></td><td>232 👍</td><td>54 💬</td></tr>
+<tr><td>7.</td><td><a href='https://www.bbc.co.uk/news/articles/cw62p1pevy79o'>Acorn Computers co-founder Chris Curry dies aged 80</a></td><td>97 👍</td><td>25 💬</td></tr>
+<tr><td>8.</td><td><a href='https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/'>A Brain Tumor Patient's Journey</a></td><td>44 👍</td><td>4 💬</td></tr>
+<tr><td>9.</td><td><a href='https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/'>Critical security update in Home Assistant 2026.12.2</a></td><td>115 👍</td><td>113 💬</td></tr>
+<tr><td>10.</td><td><a href='https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html'>Sony's Camera BootROM Backdoor</a></td><td>31 👍</td><td>28 💬</td></tr>
 </table>
 
-<b>12 Dec 2026, 05:59 UTC</b>
+<sub>🕐 Last news update: <b>12 Dec 2026, 22:45 UTC</b> · Data from Hacker News</sub>
 
 ---
 
@@ -303,20 +303,20 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 
 ### 📖 Word of the Day
 
-> **Juxtaposition** · */ˌdʒʌk.stə.pəˈzɪʃ.ən/*
+> **Labyrinthine** · */læb.əˈɹɪn.θaɪn/*
 >
-> *noun* — The nearness of objects with little or no delimiter.
+> *adjective* — Physically resembling a labyrinth; with the qualities of a maze.
 >
-> 💬 *"Today's word is 'juxtaposition' — try using it in conversation!"*
+> 💬 *"Today's word is 'labyrinthine' — try using it in conversation!"*
 
 </td>
 <td width="50%">
 
 ### 🏛️ Philosopher's Quote
 
-> *"Nothing is really work unless you would rather be doing something else."*
+> *"If you want to be happy, set a goal that commands your thoughts, liberates your energy, and inspires your hopes."*
 >
-> — **James Matthew Barrie**
+> — **Andrew Carnegie**
 
 </td>
 </tr>
@@ -325,7 +325,7 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 
 ### 🧠 Fun Fact
 
-> Paper was invented early in the second century by Chinese eunuch.
+> King Louis XIX ruled France for 15 minutes.
 
 </td>
 <td>
@@ -334,9 +334,9 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 
 > 🌑 New Moon
 
-### 📜 On This Day (December 11)
+### 📜 On This Day (December 12)
 
-> **1907** — The original Parliament House in Wellington, New Zealand, was destroyed by fire (pictured).
+> **1941** — The Holocaust: At a Nazi Party meeting in the Reich Chancellery, Adolf Hitler declared the imminent destruction of the Jewish people.
 
 </td>
 </tr>
@@ -349,16 +349,16 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 
 | 🎉 Event | 📅 Days Left |
 |-----------|-------------|
-| 🎆 New Year | `███████████████████░` **20** days |
-| 💝 Valentine's Day | `█████████████████░░░` **64** days |
-| 🥧 Pi Day | `███████████████░░░░░` **92** days |
-| 🍀 St. Patrick's Day | `███████████████░░░░░` **95** days |
-| 🌍 Earth Day | `█████████████░░░░░░░` **131** days |
-| ⚔️ Star Wars Day | `█████████████░░░░░░░` **143** days |
-| ☀️ Summer Solstice | `██████████░░░░░░░░░░` **190** days |
-| 🎃 Halloween | `███░░░░░░░░░░░░░░░░░` **323** days |
-| 🎄 Christmas | `████████████████████` **13** days |
-| 🎊 New Year's Eve | `███████████████████░` **19** days |
+| 🎆 New Year | `███████████████████░` **19** days |
+| 💝 Valentine's Day | `█████████████████░░░` **63** days |
+| 🥧 Pi Day | `████████████████░░░░` **91** days |
+| 🍀 St. Patrick's Day | `███████████████░░░░░` **94** days |
+| 🌍 Earth Day | `█████████████░░░░░░░` **130** days |
+| ⚔️ Star Wars Day | `█████████████░░░░░░░` **142** days |
+| ☀️ Summer Solstice | `██████████░░░░░░░░░░` **189** days |
+| 🎃 Halloween | `███░░░░░░░░░░░░░░░░░` **322** days |
+| 🎄 Christmas | `████████████████████` **12** days |
+| 🎊 New Year's Eve | `████████████████████` **18** days |
 
 ---
 
