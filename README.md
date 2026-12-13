@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://science.caseyhandmer.com/alzheimers/'>I found re-used images in Alzheimer's papers</a></td><td>98 👍</td><td>36 💬</td></tr>
-<tr><td>2.</td><td><a href='https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf'>The abc conjecture [pdf]</a></td><td>419 👍</td><td>415 💬</td></tr>
-<tr><td>3.</td><td><a href='https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf'>OpenAI claims a proof of Schanuel's conjecture [pdf]</a></td><td>73 👍</td><td>24 💬</td></tr>
-<tr><td>4.</td><td><a href='https://www.tunbury.org/2026/12/02/zinc-fpga/'>Zinc: An OCaml Bytecode CPU on FPGA</a></td><td>37 👍</td><td>0 💬</td></tr>
-<tr><td>5.</td><td><a href='https://github.com/McFredward/TableTop-Beamer'>TableTop-Beamer: Atmospheric projection mapping for tabletop board ...</a></td><td>220 👍</td><td>47 💬</td></tr>
-<tr><td>6.</td><td><a href='https://www.openwall.com/lists/oss-security/2026/12/12/5'>MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-au...</a></td><td>232 👍</td><td>54 💬</td></tr>
-<tr><td>7.</td><td><a href='https://www.bbc.co.uk/news/articles/cw62p1pevy79o'>Acorn Computers co-founder Chris Curry dies aged 80</a></td><td>97 👍</td><td>25 💬</td></tr>
-<tr><td>8.</td><td><a href='https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/'>A Brain Tumor Patient's Journey</a></td><td>44 👍</td><td>4 💬</td></tr>
-<tr><td>9.</td><td><a href='https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/'>Critical security update in Home Assistant 2026.12.2</a></td><td>115 👍</td><td>113 💬</td></tr>
-<tr><td>10.</td><td><a href='https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html'>Sony's Camera BootROM Backdoor</a></td><td>31 👍</td><td>28 💬</td></tr>
+<tr><td>1.</td><td><a href='https://science.caseyhandmer.com/alzheimers/'>I found re-used images in Alzheimer's papers</a></td><td>394 👍</td><td>181 💬</td></tr>
+<tr><td>2.</td><td><a href='https://math.mit.edu/~drew/erh/'>OpenAI's proof of the Extended Riemann Hypothesis passes lean checks</a></td><td>250 👍</td><td>141 💬</td></tr>
+<tr><td>3.</td><td><a href='https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf'>The abc conjecture [pdf]</a></td><td>514 👍</td><td>491 💬</td></tr>
+<tr><td>4.</td><td><a href='https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/'>S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Tr...</a></td><td>40 👍</td><td>8 💬</td></tr>
+<tr><td>5.</td><td><a href='https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/'>Installing PWA just became way easier</a></td><td>107 👍</td><td>27 💬</td></tr>
+<tr><td>6.</td><td><a href='https://github.com/McFredward/TableTop-Beamer'>TableTop-Beamer: Atmospheric projection mapping for tabletop board ...</a></td><td>308 👍</td><td>61 💬</td></tr>
+<tr><td>7.</td><td><a href='https://pet-the-cat.pages.dev/'>Cat Petting Simulator</a></td><td>180 👍</td><td>68 💬</td></tr>
+<tr><td>8.</td><td><a href='https://www.tunbury.org/2026/12/02/zinc-fpga/'>Zinc: An OCaml Bytecode CPU on FPGA</a></td><td>106 👍</td><td>5 💬</td></tr>
+<tr><td>9.</td><td><a href='https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md'>Extracting Smart Home Device Firmware with Electromagnetic Fault In...</a></td><td>3 👍</td><td>0 💬</td></tr>
+<tr><td>10.</td><td><a href='https://tylerwhughes.com/accordion/'>Play accordion on your laptop keyboard</a></td><td>14 👍</td><td>2 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>12 Dec 2026, 22:45 UTC</b> · Data from Hacker News</sub>
+<b>13 Dec 2026, 04:46 UTC</b>
 
 ---
 
