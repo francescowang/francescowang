@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://gravitylinux.org/blog/m4-release/'>Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linu...</a></td><td>199 👍</td><td>77 💬</td></tr>
-<tr><td>2.</td><td><a href='https://www.sid.ai/research/llm-output-vs-human-text'>AI is writing the equivalent of the public internet every 15 days</a></td><td>236 👍</td><td>195 💬</td></tr>
-<tr><td>3.</td><td><a href='https://news.ycombinator.com/item?id=50880426'>Ask HN: What are you working on? (December 2026)</a></td><td>85 👍</td><td>278 💬</td></tr>
-<tr><td>4.</td><td><a href='https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/'>AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors</a></td><td>238 👍</td><td>60 💬</td></tr>
-<tr><td>5.</td><td><a href='https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md'>Native macOS on OnePlus Pad 2 Pro</a></td><td>40 👍</td><td>11 💬</td></tr>
-<tr><td>6.</td><td><a href='https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth'>The SØPHIA Android app can spot undercover cop cars using WiFi and ...</a></td><td>151 👍</td><td>81 💬</td></tr>
-<tr><td>7.</td><td><a href='https://www.columbia.edu/~col8/lobsterarticle.pdf'>Consider the Lobster (2004) [pdf]</a></td><td>77 👍</td><td>21 💬</td></tr>
-<tr><td>8.</td><td><a href='https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/'>Google Fi adds Verizon as a second 5G network</a></td><td>105 👍</td><td>71 💬</td></tr>
-<tr><td>9.</td><td><a href='https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036'>Bild AI (YC W25) Is a Founding Product Engineer</a></td><td>1 👍</td><td>0 💬</td></tr>
-<tr><td>10.</td><td><a href='https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/'>First steps on a new server</a></td><td>326 👍</td><td>157 💬</td></tr>
+<tr><td>1.</td><td><a href='https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/'>Young viewers are losing interest in AI-made content</a></td><td>129 👍</td><td>127 💬</td></tr>
+<tr><td>2.</td><td><a href='https://nvd.nist.gov/vuln/detail/cve-2026-146431'>CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecds...</a></td><td>154 👍</td><td>46 💬</td></tr>
+<tr><td>3.</td><td><a href='https://vurt.org/articles/leaving-canonical/'>I’m leaving Canonical and planning to support open source software ...</a></td><td>209 👍</td><td>43 💬</td></tr>
+<tr><td>4.</td><td><a href='https://gravitylinux.org/blog/m4-release/'>Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linu...</a></td><td>403 👍</td><td>188 💬</td></tr>
+<tr><td>5.</td><td><a href='https://news.ycombinator.com/item?id=50880426'>Ask HN: What are you working on? (December 2026)</a></td><td>191 👍</td><td>631 💬</td></tr>
+<tr><td>6.</td><td><a href='https://colo.to/vtv.html'>Photographic VR at 30 FPS on a 90 MHz Pentium in 1994</a></td><td>47 👍</td><td>7 💬</td></tr>
+<tr><td>7.</td><td><a href='https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/'>Ancient DNA shows no sign of modern dog breeds until the Middle Ages</a></td><td>110 👍</td><td>49 💬</td></tr>
+<tr><td>8.</td><td><a href='https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth'>The SØPHIA Android app can spot undercover cop cars using WiFi and ...</a></td><td>264 👍</td><td>116 💬</td></tr>
+<tr><td>9.</td><td><a href='https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md'>Native macOS on OnePlus Pad 2 Pro</a></td><td>137 👍</td><td>55 💬</td></tr>
+<tr><td>10.</td><td><a href='https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/'>First steps on a new server</a></td><td>440 👍</td><td>208 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>13 Dec 2026, 22:19 UTC</b> · Data from Hacker News</sub>
+<b>14 Dec 2026, 03:54 UTC</b>
 
 ---
 
