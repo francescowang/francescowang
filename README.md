@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://simonwillison.net/2026/Dec/13/astra-is-a-beast/'>GPT-6.3 Astra is a beast at video creation and 3D modeling</a></td><td>160 👍</td><td>64 💬</td></tr>
-<tr><td>2.</td><td><a href='https://openai.com/index/meet-skydive/'>Skydive</a></td><td>1118 👍</td><td>1013 💬</td></tr>
-<tr><td>3.</td><td><a href='https://api-docs.deepseek.com/zh-cn/updates/'>DeepSeek-v4.1-Flash-1214</a></td><td>1917 👍</td><td>823 💬</td></tr>
-<tr><td>4.</td><td><a href='https://rfd.shared.oxide.computer/rfd/0801'>Technical Review at Oxide</a></td><td>211 👍</td><td>63 💬</td></tr>
-<tr><td>5.</td><td><a href='https://github.com/ds-kimi/keytremor'>MacBooks can feel what you type: read keystrokes from the built-in ...</a></td><td>199 👍</td><td>69 💬</td></tr>
-<tr><td>6.</td><td><a href='https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/'>Unauthorized access to the information system of France's Ministry ...</a></td><td>138 👍</td><td>33 💬</td></tr>
-<tr><td>7.</td><td><a href='https://gemini.google/overview/agent/'>Gemini Agent</a></td><td>431 👍</td><td>209 💬</td></tr>
-<tr><td>8.</td><td><a href='https://ethanmarcotte.com/wrote/no-home/'>No home</a></td><td>341 👍</td><td>126 💬</td></tr>
-<tr><td>9.</td><td><a href='https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026'>Haiku Activity and Contract Report, November 2026</a></td><td>15 👍</td><td>2 💬</td></tr>
-<tr><td>10.</td><td><a href='https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/'>I cut GTA Online loading times by 70% (2021)</a></td><td>276 👍</td><td>115 💬</td></tr>
+<tr><td>1.</td><td><a href='https://simonwillison.net/2026/Dec/13/astra-is-a-beast/'>GPT-6.3 Astra is a beast at video creation and 3D modeling</a></td><td>615 👍</td><td>278 💬</td></tr>
+<tr><td>2.</td><td><a href='https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf'>Beal's Conjecture Solved [pdf]</a></td><td>58 👍</td><td>37 💬</td></tr>
+<tr><td>3.</td><td><a href='https://openai.com/index/meet-skydive/'>Skydive</a></td><td>1425 👍</td><td>1205 💬</td></tr>
+<tr><td>4.</td><td><a href='https://api-docs.deepseek.com/zh-cn/updates/'>DeepSeek-v4.1-Flash-1214</a></td><td>2163 👍</td><td>907 💬</td></tr>
+<tr><td>5.</td><td><a href='https://sslboard.com/blog/p384-certificates-lets-encrypt.md/'>How to get P-384 certificates from Let's Encrypt</a></td><td>150 👍</td><td>57 💬</td></tr>
+<tr><td>6.</td><td><a href='https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html'>Qualcomm builds its next flagship phone chip like a laptop processor</a></td><td>62 👍</td><td>45 💬</td></tr>
+<tr><td>7.</td><td><a href='https://google.github.io/mecari/'>Mecari – Japanese pronunciation and pitch accent predictor</a></td><td>38 👍</td><td>9 💬</td></tr>
+<tr><td>8.</td><td><a href='https://rfd.shared.oxide.computer/rfd/0801'>Technical Review at Oxide</a></td><td>369 👍</td><td>112 💬</td></tr>
+<tr><td>9.</td><td><a href='https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html'>Why Scientists Can't Recreate the Sound of Stradivarius Violins</a></td><td>23 👍</td><td>36 💬</td></tr>
+<tr><td>10.</td><td><a href='https://github.com/ds-kimi/keytremor'>MacBooks can feel what you type: read keystrokes from the built-in ...</a></td><td>332 👍</td><td>97 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>15 Dec 2026, 02:49 UTC</b> · Data from Hacker News</sub>
+<b>15 Dec 2026, 10:13 UTC</b>
 
 ---
 
