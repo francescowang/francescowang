@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/'>Gemini Titanium</a></td><td>265 👍</td><td>126 💬</td></tr>
-<tr><td>2.</td><td><a href='https://www.allstate.com/serviceupdate'>Allstate has been attacked almost continuously by AI tools</a></td><td>115 👍</td><td>53 💬</td></tr>
-<tr><td>3.</td><td><a href='https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/'>Micron and Apple expand partnership with American-made memory</a></td><td>208 👍</td><td>78 💬</td></tr>
-<tr><td>4.</td><td><a href='https://github.com/saadkamal/opensky'>Opensky – Open-source alternative to OpenAI Skydive</a></td><td>153 👍</td><td>48 💬</td></tr>
-<tr><td>5.</td><td><a href='https://arxiv.org/abs/2612.23815'>Decoupling the Unix Dynamic Linker from the C Library</a></td><td>134 👍</td><td>44 💬</td></tr>
-<tr><td>6.</td><td><a href='https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/'>Google to pay $1B, let schools opt out of AI mode in FTC settlement</a></td><td>210 👍</td><td>56 💬</td></tr>
-<tr><td>7.</td><td><a href='https://www.workatastartup.com/jobs/130698'>Statular (YC S23) Is Hiring a Founding Engineer</a></td><td>1 👍</td><td>0 💬</td></tr>
-<tr><td>8.</td><td><a href='https://blog.ui.com/article/introducing-unifi-remote'>Ubiquiti Introduces UniFi Remote and Hardware KVM</a></td><td>193 👍</td><td>75 💬</td></tr>
-<tr><td>9.</td><td><a href='https://www.fast.ai/posts/2026-12-09-problem-finding/'>AI Undermines Decades of Research on Effective Problem Solving</a></td><td>18 👍</td><td>3 💬</td></tr>
-<tr><td>10.</td><td><a href='https://cloud-lab-lovis.vercel.app'>Volumetric clouds in WebGL 2, rendered in real time in the browser</a></td><td>358 👍</td><td>73 💬</td></tr>
+<tr><td>1.</td><td><a href='https://annas-archive.gl/'>The End of Anna's Archive</a></td><td>1185 👍</td><td>277 💬</td></tr>
+<tr><td>2.</td><td><a href='https://www.ownyourphone.org/'>Own Your Phone Initiative</a></td><td>174 👍</td><td>39 💬</td></tr>
+<tr><td>3.</td><td><a href='https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/'>Gemini Live 1 and Gemini Live Duplex 1</a></td><td>90 👍</td><td>27 💬</td></tr>
+<tr><td>4.</td><td><a href='https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/'>Tapping Don't Allow did not stop an app from accessing camera in iOS</a></td><td>144 👍</td><td>45 💬</td></tr>
+<tr><td>5.</td><td><a href='https://redis.io/blog/security-incident-redis-development-systems-122026/'>Redis confirms breach: 8.4 MB of backups from 26 customer databases...</a></td><td>118 👍</td><td>30 💬</td></tr>
+<tr><td>6.</td><td><a href='https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html'>Further theorems beyond the 41 dropped by Alpöge–Anon–Claude</a></td><td>69 👍</td><td>20 💬</td></tr>
+<tr><td>7.</td><td><a href='https://www.fast.ai/posts/2026-12-09-problem-finding/'>AI undermines decades of research on effective problem solving</a></td><td>234 👍</td><td>102 💬</td></tr>
+<tr><td>8.</td><td><a href='https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/'>Micron and Apple expand partnership with American-made memory</a></td><td>354 👍</td><td>145 💬</td></tr>
+<tr><td>9.</td><td><a href='https://lists.x.org/archives/xorg-announce/2026-December/003775.html'>Xorg-Server 26.1.0</a></td><td>40 👍</td><td>3 💬</td></tr>
+<tr><td>10.</td><td><a href='https://github.com/saadkamal/opensky'>Opensky – Open-source alternative to OpenAI Skydive</a></td><td>328 👍</td><td>94 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>16 Dec 2026, 17:38 UTC</b> · Data from Hacker News</sub>
+<b>16 Dec 2026, 21:18 UTC</b>
 
 ---
 
