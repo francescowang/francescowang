@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://www.youtube.com/watch?v=1Lka-hNXP74'>Rtings discovers TV firmware mentioning their name, used to cheat d...</a></td><td>187 👍</td><td>38 💬</td></tr>
-<tr><td>2.</td><td><a href='https://github.com/lostfnm/hotd0g'>Researcher releases iOS zero-day after no response from Apple</a></td><td>1820 👍</td><td>936 💬</td></tr>
-<tr><td>3.</td><td><a href='https://www.health100.com/phr_privacy_policy'>Privacy and Security Notice: Health100 Personal Health Records Priv...</a></td><td>337 👍</td><td>99 💬</td></tr>
-<tr><td>4.</td><td><a href='https://blog.comma.ai/openpilot1.0/'>OpenPilot 1.0</a></td><td>618 👍</td><td>233 💬</td></tr>
-<tr><td>5.</td><td><a href='https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/'>Gemini Decision 2</a></td><td>215 👍</td><td>72 💬</td></tr>
-<tr><td>6.</td><td><a href='https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/'>Way faster lossless compression with LLMs</a></td><td>14 👍</td><td>2 💬</td></tr>
-<tr><td>7.</td><td><a href='https://www.aeaweb.org/articles?id=10.1257/aer.20231366'>Hospital closures cut patient mortality by shifting patients to bet...</a></td><td>47 👍</td><td>39 💬</td></tr>
-<tr><td>8.</td><td><a href='https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/'>Can AI Models Think Creatively? Scientists Fed Them Fake Universes ...</a></td><td>30 👍</td><td>28 💬</td></tr>
-<tr><td>9.</td><td><a href='https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/'>AI was cheap until we couldn't work without it</a></td><td>84 👍</td><td>143 💬</td></tr>
-<tr><td>10.</td><td><a href='https://go.dev/blog/llm-era'>Go Contributions in the LLM Era</a></td><td>341 👍</td><td>117 💬</td></tr>
+<tr><td>1.</td><td><a href='https://www.youtube.com/watch?v=1Lka-hNXP74'>Rtings discovers TV firmware mentioning their name, used to cheat d...</a></td><td>448 👍</td><td>93 💬</td></tr>
+<tr><td>2.</td><td><a href='https://github.com/lostfnm/hotd0g'>Researcher releases iOS zero-day after no response from Apple</a></td><td>1989 👍</td><td>1029 💬</td></tr>
+<tr><td>3.</td><td><a href='https://blog.comma.ai/openpilot1.0/'>OpenPilot 1.0</a></td><td>736 👍</td><td>277 💬</td></tr>
+<tr><td>4.</td><td><a href='https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/'>AI attack tools are making margin calls on tech debt</a></td><td>99 👍</td><td>61 💬</td></tr>
+<tr><td>5.</td><td><a href='https://www.health100.com/phr_privacy_policy'>Privacy and Security Notice: Health100 Personal Health Records Priv...</a></td><td>358 👍</td><td>102 💬</td></tr>
+<tr><td>6.</td><td><a href='https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/'>Way faster lossless compression with LLMs</a></td><td>87 👍</td><td>32 💬</td></tr>
+<tr><td>7.</td><td><a href='https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/'>Gemini Decision 2</a></td><td>325 👍</td><td>94 💬</td></tr>
+<tr><td>8.</td><td><a href='https://swissmakers.ch/en/shell-history-atuin/'>The 'magical' Shell history: Atuin</a></td><td>21 👍</td><td>2 💬</td></tr>
+<tr><td>9.</td><td><a href='https://openintelligence.foundation/protect-open-models/'>We call upon Congress to protect open source and open-weight A.I.</a></td><td>610 👍</td><td>236 💬</td></tr>
+<tr><td>10.</td><td><a href='https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026'>Elliptic Curve Discrete Logarithms in L[1/2] Time</a></td><td>18 👍</td><td>5 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>16 Dec 2026, 02:40 UTC</b> · Data from Hacker News</sub>
+<b>16 Dec 2026, 06:02 UTC</b>
 
 ---
 
