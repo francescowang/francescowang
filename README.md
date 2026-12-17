@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://news.ycombinator.com/item?id=50927980'>Tell HN: Canada just passed privacy-destroying Bill C-22, companies...</a></td><td>1969 👍</td><td>774 💬</td></tr>
-<tr><td>2.</td><td><a href='https://annas-archive.gl/'>The end of Anna's Archive</a></td><td>3501 👍</td><td>870 💬</td></tr>
-<tr><td>3.</td><td><a href='https://news.ycombinator.com/item?id=50933107'>Opus5.5 safeguards trigger when asking about Huawei GPU and local m...</a></td><td>329 👍</td><td>130 💬</td></tr>
-<tr><td>4.</td><td><a href='https://www.ownyourphone.org/'>Own Your Phone</a></td><td>1437 👍</td><td>398 💬</td></tr>
-<tr><td>5.</td><td><a href='https://community.wolfram.com/t/2027-is-prime-year/28811'>2027 is prime year</a></td><td>195 👍</td><td>44 💬</td></tr>
-<tr><td>6.</td><td><a href='https://windscribe.com/blog/windscribe-is-leaving-canada/'>Windscribe Is Leaving Canada</a></td><td>581 👍</td><td>134 💬</td></tr>
-<tr><td>7.</td><td><a href='https://seclists.org/oss-sec/2026/q4/1214'>Linux privilege escalation on every kernel from v4.20</a></td><td>515 👍</td><td>209 💬</td></tr>
-<tr><td>8.</td><td><a href='https://fontsinuse.com/uses/28760/neon-genesis-evangelion'>Typography of Neon Genesis Evangelion (2019)</a></td><td>130 👍</td><td>18 💬</td></tr>
-<tr><td>9.</td><td><a href='https://www.freebsd.org/releases/15.2R/relnotes/'>FreeBSD 15.2</a></td><td>171 👍</td><td>47 💬</td></tr>
-<tr><td>10.</td><td><a href='https://www.pgbouncer.org/changelog.html#pgbouncer-126x'>PgBouncer 1.26.2 fixes 10 CVEs, including login with the password '...</a></td><td>241 👍</td><td>68 💬</td></tr>
+<tr><td>1.</td><td><a href='https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake'>Bill C-22's passage is a generational mistake</a></td><td>712 👍</td><td>170 💬</td></tr>
+<tr><td>2.</td><td><a href='https://opencode.ai/changelog/v2.6.0'>OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB...</a></td><td>431 👍</td><td>233 💬</td></tr>
+<tr><td>3.</td><td><a href='https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7'>Mistral 5 Flash and Nano</a></td><td>230 👍</td><td>66 💬</td></tr>
+<tr><td>4.</td><td><a href='https://canarics.com/blog/google-suspended-our-gcp-project'>Google suspended our whole GCP project on a suspected Gemini terms ...</a></td><td>94 👍</td><td>28 💬</td></tr>
+<tr><td>5.</td><td><a href='https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists'>Spotify Shocked to Learn Someone Else Distributing Music Without Pa...</a></td><td>182 👍</td><td>63 💬</td></tr>
+<tr><td>6.</td><td><a href='https://www.anthropic.com/conjectures'>Claude Conjectures</a></td><td>85 👍</td><td>25 💬</td></tr>
+<tr><td>7.</td><td><a href='https://news.ycombinator.com/item?id=50927980'>Tell HN: Canada just passed privacy-destroying Bill C-22, companies...</a></td><td>2346 👍</td><td>944 💬</td></tr>
+<tr><td>8.</td><td><a href='https://tasklet.ai/careers/customer-success-engineer'>Tasklet (YC P26) Is Hiring for Customer Success in SF</a></td><td>1 👍</td><td>0 💬</td></tr>
+<tr><td>9.</td><td><a href='https://news.ycombinator.com/item?id=50936177'>Ask HN: Google disabled my company's billing mail out of the blue</a></td><td>381 👍</td><td>144 💬</td></tr>
+<tr><td>10.</td><td><a href='https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp'>CVE-2026-128988: PHP shell escaping bypass legacy charsets – comman...</a></td><td>157 👍</td><td>59 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>17 Dec 2026, 13:50 UTC</b> · Data from Hacker News</sub>
+<b>17 Dec 2026, 17:59 UTC</b>
 
 ---
 
