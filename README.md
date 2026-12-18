@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://enshittification.peng.ly/'>Show HN: Everything Is Shit Now</a></td><td>187 👍</td><td>70 💬</td></tr>
-<tr><td>2.</td><td><a href='https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328'>IP address retention by ISPs approved in Germany</a></td><td>198 👍</td><td>149 💬</td></tr>
-<tr><td>3.</td><td><a href='https://hamel.dev/blog/posts/benchmarks/'>Lies, Damned Lies, and AI Benchmarks</a></td><td>179 👍</td><td>69 💬</td></tr>
-<tr><td>4.</td><td><a href='https://meet.hn'>The Hacker News community in your city</a></td><td>551 👍</td><td>197 💬</td></tr>
-<tr><td>5.</td><td><a href='https://github.com/jonathanmuller/NoModem'>NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card</a></td><td>368 👍</td><td>99 💬</td></tr>
-<tr><td>6.</td><td><a href='https://mistral.ai/news/mistral-5/'>Mistral 5 Nano and Flash</a></td><td>1476 👍</td><td>360 💬</td></tr>
-<tr><td>7.</td><td><a href='https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake'>Bill C-22's passage is a generational mistake</a></td><td>1549 👍</td><td>426 💬</td></tr>
-<tr><td>8.</td><td><a href='https://github.com/web-casa/divemakeup'>Open-source ~30 MB Go alternative to OpenAI Skydive</a></td><td>165 👍</td><td>79 💬</td></tr>
-<tr><td>9.</td><td><a href='https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm'>Glasskube (YC S24) Is Hiring a Founding GTM in Chicago</a></td><td>1 👍</td><td>0 💬</td></tr>
-<tr><td>10.</td><td><a href='https://news.ycombinator.com/item?id=50950472'>Ask HN: Should HN have its own /meet page?</a></td><td>28 👍</td><td>18 💬</td></tr>
+<tr><td>1.</td><td><a href='https://murugappan.com/long-live-annas-archive/'>Long Live Anna's Archive</a></td><td>718 👍</td><td>206 💬</td></tr>
+<tr><td>2.</td><td><a href='https://openai.com/index/introducing-gpt-live-1-2/'>GPT‑Live‑1.2 with full-duplex video</a></td><td>180 👍</td><td>62 💬</td></tr>
+<tr><td>3.</td><td><a href='https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/'>Gemini Helium</a></td><td>219 👍</td><td>170 💬</td></tr>
+<tr><td>4.</td><td><a href='https://chalmovsky.com/posts/contabo'>Contabo got pwned. How bad is it? They'd like to know too</a></td><td>203 👍</td><td>44 💬</td></tr>
+<tr><td>5.</td><td><a href='https://github.com/anthropics/rattle'>Anthropic's Rattle Language</a></td><td>198 👍</td><td>136 💬</td></tr>
+<tr><td>6.</td><td><a href='https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/'>An attack with explosive drones in Colombia on Tuesday left more th...</a></td><td>16 👍</td><td>6 💬</td></tr>
+<tr><td>7.</td><td><a href='https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959'>The Future of Libjpeg-Turbo</a></td><td>85 👍</td><td>45 💬</td></tr>
+<tr><td>8.</td><td><a href='https://hamel.dev/blog/posts/benchmarks/'>Lies, Damned Lies, and AI Benchmarks</a></td><td>345 👍</td><td>141 💬</td></tr>
+<tr><td>9.</td><td><a href='https://meet.hn'>The Hacker News community in your city</a></td><td>704 👍</td><td>250 💬</td></tr>
+<tr><td>10.</td><td><a href='https://github.com/jonathanmuller/NoModem'>NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card</a></td><td>528 👍</td><td>146 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>18 Dec 2026, 13:26 UTC</b> · Data from Hacker News</sub>
+<b>18 Dec 2026, 17:47 UTC</b>
 
 ---
 
