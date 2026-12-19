@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://news.ycombinator.com/item?id=50962809'>Wix refunded my com domain transfer, locked my account, and now cla...</a></td><td>334 👍</td><td>54 💬</td></tr>
-<tr><td>2.</td><td><a href='https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/'>What Happened to 3dfx</a></td><td>59 👍</td><td>26 💬</td></tr>
-<tr><td>3.</td><td><a href='https://project-elyx.github.io/ATor/'>Anna's Archive Torrent Swarm Triage</a></td><td>1252 👍</td><td>337 💬</td></tr>
-<tr><td>4.</td><td><a href='https://dev.meta.ai/models/muse-glimmer'>Muse Glimmer 1.5</a></td><td>598 👍</td><td>178 💬</td></tr>
-<tr><td>5.</td><td><a href='https://weirdware.io/aurora/cyberpunk-performance.html'>Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook</a></td><td>299 👍</td><td>163 💬</td></tr>
-<tr><td>6.</td><td><a href='https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html'>PureDarwin 2026.12: A Fresh Start</a></td><td>47 👍</td><td>2 💬</td></tr>
-<tr><td>7.</td><td><a href='https://mylesmarino.com/posts/ibm'>The Missing IBM Slides</a></td><td>90 👍</td><td>7 💬</td></tr>
-<tr><td>8.</td><td><a href='https://portwatch-vi.xyz/'>GTA VI Now Playable at 30 FPS on Linux</a></td><td>520 👍</td><td>440 💬</td></tr>
-<tr><td>9.</td><td><a href='https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/'>Gemini Helium</a></td><td>731 👍</td><td>601 💬</td></tr>
-<tr><td>10.</td><td><a href='https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/'>Gitlab.com now supports post-quantum SSH keys</a></td><td>141 👍</td><td>14 💬</td></tr>
+<tr><td>1.</td><td><a href='https://github.com/the-shop/mitnc'>Mitnc – MIT for everyone except Anthropic license</a></td><td>273 👍</td><td>84 💬</td></tr>
+<tr><td>2.</td><td><a href='https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her'>UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975</a></td><td>164 👍</td><td>83 💬</td></tr>
+<tr><td>3.</td><td><a href='https://twitter.com/mark_k/status/2134189805395120497'>Anthropic is becoming one of the greatest threats to scientific fre...</a></td><td>661 👍</td><td>239 💬</td></tr>
+<tr><td>4.</td><td><a href='https://emreed.net/LowTech_Directory'>Low Tech Webring Directory</a></td><td>20 👍</td><td>2 💬</td></tr>
+<tr><td>5.</td><td><a href='https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/'>The Wastefulness of Tech</a></td><td>280 👍</td><td>192 💬</td></tr>
+<tr><td>6.</td><td><a href='https://news.ycombinator.com/item?id=50962809'>Wix refunded my com domain transfer, locked my account, and now cla...</a></td><td>741 👍</td><td>227 💬</td></tr>
+<tr><td>7.</td><td><a href='https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html'>Semantic Versioning Is Dead</a></td><td>31 👍</td><td>38 💬</td></tr>
+<tr><td>8.</td><td><a href='https://github.com/drcode/lisperati-1000-diy'>Lisperati 1000 DIY handheld computer</a></td><td>51 👍</td><td>8 💬</td></tr>
+<tr><td>9.</td><td><a href='https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/'>Self-hosting your own media considered harmful according to YouTube...</a></td><td>54 👍</td><td>8 💬</td></tr>
+<tr><td>10.</td><td><a href='https://project-elyx.github.io/ATor/'>Anna's Archive Torrent Swarm Triage</a></td><td>1377 👍</td><td>363 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>19 Dec 2026, 12:49 UTC</b> · Data from Hacker News</sub>
+<b>19 Dec 2026, 17:13 UTC</b>
 
 ---
 
