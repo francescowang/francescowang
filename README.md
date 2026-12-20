@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://github.com/LEXUGE/robotic'>Block Anthropic traffic from your websites</a></td><td>31 👍</td><td>6 💬</td></tr>
-<tr><td>2.</td><td><a href='https://news.ycombinator.com/item?id=50975131'>Show HN: A web browser for going down rabbit holes</a></td><td>119 👍</td><td>64 💬</td></tr>
-<tr><td>3.</td><td><a href='https://colinhacks.com/essays/typescript-content-mappers'>TypeScript's new Content Mapper API is a big deal</a></td><td>243 👍</td><td>63 💬</td></tr>
-<tr><td>4.</td><td><a href='https://www.dcaulfield.com/memorisation-chatgpt'>We Still Need to Memorise</a></td><td>70 👍</td><td>37 💬</td></tr>
-<tr><td>5.</td><td><a href='https://news.ycombinator.com/item?id=50929628'>The reconstructed Simula 1986 standard is now available</a></td><td>101 👍</td><td>6 💬</td></tr>
-<tr><td>6.</td><td><a href='https://mightycamera.com/pro'>Show HN: Tiny Camera with Lidar and SLAM for drones and robots</a></td><td>33 👍</td><td>7 💬</td></tr>
-<tr><td>7.</td><td><a href='https://news.ycombinator.com/item?id=50968353'>Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code</a></td><td>1561 👍</td><td>478 💬</td></tr>
-<tr><td>8.</td><td><a href='https://github.com/jordanful/supergif'>Show HN: Supergif – Rethinking GIF compression 38 years later</a></td><td>73 👍</td><td>18 💬</td></tr>
-<tr><td>9.</td><td><a href='https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg'>Cloudflare blocks users who try to avoid being fingerprinted</a></td><td>99 👍</td><td>49 💬</td></tr>
-<tr><td>10.</td><td><a href='https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ'>Great Stalacpipe Organ</a></td><td>8 👍</td><td>1 💬</td></tr>
+<tr><td>1.</td><td><a href='https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html'>It's already too late</a></td><td>164 👍</td><td>101 💬</td></tr>
+<tr><td>2.</td><td><a href='https://news.ycombinator.com/item?id=50975131'>Show HN: A web browser for going down rabbit holes</a></td><td>264 👍</td><td>133 💬</td></tr>
+<tr><td>3.</td><td><a href='https://github.com/LEXUGE/robotic'>Block Anthropic traffic from your websites</a></td><td>996 👍</td><td>416 💬</td></tr>
+<tr><td>4.</td><td><a href='https://colinhacks.com/essays/typescript-content-mappers'>TypeScript's new Content Mapper API is a big deal</a></td><td>408 👍</td><td>107 💬</td></tr>
+<tr><td>5.</td><td><a href='https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf'>The free-energy principle: a unified brain theory? (2010) [pdf]</a></td><td>23 👍</td><td>2 💬</td></tr>
+<tr><td>6.</td><td><a href='https://windigoproductions.itch.io/rome-rise-and-fall'>Rome: Rise and Fall – A new C64 strategy game</a></td><td>102 👍</td><td>20 💬</td></tr>
+<tr><td>7.</td><td><a href='https://www.dcaulfield.com/memorisation-chatgpt'>We Still Need to Memorise</a></td><td>199 👍</td><td>79 💬</td></tr>
+<tr><td>8.</td><td><a href='https://www.youtube.com/watch?v=t78lDbjub_c'>Flipping 450 pixels with 9 solenoids and precision timing [video]</a></td><td>65 👍</td><td>9 💬</td></tr>
+<tr><td>9.</td><td><a href='https://mightycamera.com/pro'>Show HN: Tiny Camera with Lidar and SLAM for drones and robots</a></td><td>131 👍</td><td>43 💬</td></tr>
+<tr><td>10.</td><td><a href='https://fahrplan.events.ccc.de/congress/2026/fahrplan/'>40C3 – Schedule Calendar</a></td><td>134 👍</td><td>14 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>20 Dec 2026, 12:54 UTC</b> · Data from Hacker News</sub>
+<b>20 Dec 2026, 17:27 UTC</b>
 
 ---
 
