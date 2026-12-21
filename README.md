@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://simmsreeve.com/blog/lucky/'>Anthropic Wants to End Humanity's Good Fortunes</a></td><td>369 👍</td><td>141 💬</td></tr>
-<tr><td>2.</td><td><a href='https://openai.com/index/gpt-ada-physics/'>GPT‑Ada helps physicists make progress on decades-old problems</a></td><td>127 👍</td><td>36 💬</td></tr>
-<tr><td>3.</td><td><a href='https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/'>A Protein-Folding Expert Would Like a Word with Mathematicians</a></td><td>84 👍</td><td>16 💬</td></tr>
-<tr><td>4.</td><td><a href='https://www.math.columbia.edu/~woit/wordpress/?p=16057'>The Anti-Singularity</a></td><td>58 👍</td><td>17 💬</td></tr>
-<tr><td>5.</td><td><a href='https://www.darktable.org/2026/12/darktable-5.8.0-released/'>Darktable 5.8.0 Released</a></td><td>79 👍</td><td>31 💬</td></tr>
-<tr><td>6.</td><td><a href='https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds'>Brain adapts to robotic 'Third Thumb' almost instantly, study finds</a></td><td>164 👍</td><td>58 💬</td></tr>
-<tr><td>7.</td><td><a href='https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/'>4k malicious agent skills on skills.sh deliver a Windows infostealer</a></td><td>24 👍</td><td>1 💬</td></tr>
-<tr><td>8.</td><td><a href='https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/'>Working on Servo and improving the web platform for everyone</a></td><td>291 👍</td><td>102 💬</td></tr>
-<tr><td>9.</td><td><a href='https://actionmeshv2.rsabathier.com/'>ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Ge...</a></td><td>96 👍</td><td>15 💬</td></tr>
-<tr><td>10.</td><td><a href='https://openai.com/index/voyager/'>OpenAI Voyager announced</a></td><td>286 👍</td><td>218 💬</td></tr>
+<tr><td>1.</td><td><a href='https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6'>Opus 5.6 and Sonnet 5.6</a></td><td>539 👍</td><td>484 💬</td></tr>
+<tr><td>2.</td><td><a href='https://pi.dev/roam'>Pi Roam</a></td><td>516 👍</td><td>146 💬</td></tr>
+<tr><td>3.</td><td><a href='https://www.jonat.li/writing/share-your-traces'>Don't cancel your subscriptions, open-source your traces</a></td><td>41 👍</td><td>9 💬</td></tr>
+<tr><td>4.</td><td><a href='https://antigravity.google/blog/antigravity-mobile/'>Google Antigravity on Android and iOS</a></td><td>218 👍</td><td>84 💬</td></tr>
+<tr><td>5.</td><td><a href='https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf'>Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]</a></td><td>165 👍</td><td>85 💬</td></tr>
+<tr><td>6.</td><td><a href='https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/'>Nvidia and SpaceXSI Join the Frontier Model Forum</a></td><td>53 👍</td><td>29 💬</td></tr>
+<tr><td>7.</td><td><a href='https://micjm.com/blog/fable-5-2-and-opus-5-5/'>There's currently no reason to use Fable 5.2 or Opus 5.5</a></td><td>489 👍</td><td>268 💬</td></tr>
+<tr><td>8.</td><td><a href='https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/'>4k malicious agent skills on skills.sh deliver a Windows infostealer</a></td><td>218 👍</td><td>70 💬</td></tr>
+<tr><td>9.</td><td><a href='https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford'>Lost John le Carré novella featuring George Smiley discovered in Ox...</a></td><td>52 👍</td><td>16 💬</td></tr>
+<tr><td>10.</td><td><a href='https://andonlabs.com/evals/vending-bench-3'>Vending-Bench 3</a></td><td>37 👍</td><td>14 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>21 Dec 2026, 16:18 UTC</b> · Data from Hacker News</sub>
+<b>21 Dec 2026, 21:12 UTC</b>
 
 ---
 
