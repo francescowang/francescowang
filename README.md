@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27'>Claude won't finish an XSS audit on my own website without “Defense...</a></td><td>1156 👍</td><td>316 💬</td></tr>
-<tr><td>2.</td><td><a href='https://developer.bosch-homecomfortgroup.com/'>Bosch launches official heat pump APIs for local and remote access</a></td><td>165 👍</td><td>79 💬</td></tr>
-<tr><td>3.</td><td><a href='https://aurorasilicon.org/'>Linux on Apple Silicon M1-M6</a></td><td>71 👍</td><td>41 💬</td></tr>
-<tr><td>4.</td><td><a href='https://www.intechopen.com/chapters/1241764'>Endometriosis: A Cancer-Like Phenomenon</a></td><td>45 👍</td><td>5 💬</td></tr>
-<tr><td>5.</td><td><a href='https://news.ycombinator.com/item?id=51004044'>Ask HN: Any way we could have an additional, non-AI frontpage?</a></td><td>755 👍</td><td>337 💬</td></tr>
-<tr><td>6.</td><td><a href='https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1'>"I can't give you that tokenizer"</a></td><td>2477 👍</td><td>692 💬</td></tr>
-<tr><td>7.</td><td><a href='https://mutable.cc/blog/deepseek-is-crushing-anthropic/'>DeepSeek prices may be causing Anthropic to influence government re...</a></td><td>924 👍</td><td>453 💬</td></tr>
-<tr><td>8.</td><td><a href='https://news.ycombinator.com/item?id=51002983'>I'm canceling my Anthropic Max subscription</a></td><td>809 👍</td><td>198 💬</td></tr>
-<tr><td>9.</td><td><a href='https://news.ycombinator.com/item?id=51002896'>Ask HN: Where did you move to from Claude Code</a></td><td>721 👍</td><td>316 💬</td></tr>
-<tr><td>10.</td><td><a href='https://www.kimi.ai/blog/kimi-k3-2-flash'>Kimi K3.2 Flash</a></td><td>767 👍</td><td>145 💬</td></tr>
+<tr><td>1.</td><td><a href='https://mistral.ai/news/mistral-discovery/'>Mistral Discovery: Frontier AI in the hands of scientists</a></td><td>800 👍</td><td>159 💬</td></tr>
+<tr><td>2.</td><td><a href='https://news.ycombinator.com/item?id=51010756'>Ask HN: Are you going to stop using Claude at work?</a></td><td>160 👍</td><td>100 💬</td></tr>
+<tr><td>3.</td><td><a href='https://japannews.yomiuri.co.jp/business/companies/20261211-363556/'>Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments</a></td><td>69 👍</td><td>20 💬</td></tr>
+<tr><td>4.</td><td><a href='https://www.garygitton.com/notes/rattle-lineage-audit'>Rattle, Anthropic's new language: 70% from open source, under 6% ne...</a></td><td>184 👍</td><td>65 💬</td></tr>
+<tr><td>5.</td><td><a href='https://www.intechopen.com/chapters/1241764'>Endometriosis: A cancer-like phenomenon</a></td><td>396 👍</td><td>113 💬</td></tr>
+<tr><td>6.</td><td><a href='https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27'>Claude won't finish an XSS audit on my own website without “Defense...</a></td><td>1560 👍</td><td>470 💬</td></tr>
+<tr><td>7.</td><td><a href='https://developer.bosch-homecomfortgroup.com/'>Bosch launches official heat pump APIs for local and remote access</a></td><td>378 👍</td><td>203 💬</td></tr>
+<tr><td>8.</td><td><a href='https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047'>Forgejo repo on Codeberg potentially compromised</a></td><td>23 👍</td><td>9 💬</td></tr>
+<tr><td>9.</td><td><a href='https://claude.com/changelog/claude-opus-5-6-data-retention'>Claude Opus 5.6 requires data retention by default</a></td><td>428 👍</td><td>207 💬</td></tr>
+<tr><td>10.</td><td><a href='https://www.gradiated.com/library/train-your-own-decision-model/'>You probably want to train your own decision model</a></td><td>57 👍</td><td>5 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>22 Dec 2026, 14:40 UTC</b> · Data from Hacker News</sub>
+<b>22 Dec 2026, 19:31 UTC</b>
 
 ---
 
