@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://github.com/minimaxir/hacker-news-undocumented'>Undocumented Hacker News Features</a></td><td>82 👍</td><td>33 💬</td></tr>
-<tr><td>2.</td><td><a href='https://news.ycombinator.com/item?id=51019938'>Tell HN: Claude Is Stopping My Everything</a></td><td>875 👍</td><td>331 💬</td></tr>
-<tr><td>3.</td><td><a href='https://github.com/erfanzar/inferrex'>Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE i...</a></td><td>29 👍</td><td>6 💬</td></tr>
-<tr><td>4.</td><td><a href='https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart'>Moonshot Kimi 3.2 Flash</a></td><td>279 👍</td><td>85 💬</td></tr>
-<tr><td>5.</td><td><a href='https://spectrum.ieee.org/fully-implantable-cochlear-implant-device'>Companies Race to Make Their Cochlear Implants Invisible</a></td><td>24 👍</td><td>4 💬</td></tr>
-<tr><td>6.</td><td><a href='https://news.ycombinator.com/item?id=51020354'>Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dys...</a></td><td>269 👍</td><td>179 💬</td></tr>
-<tr><td>7.</td><td><a href='https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/'>The Great AI Freakout Is Coming</a></td><td>21 👍</td><td>8 💬</td></tr>
-<tr><td>8.</td><td><a href='https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes'>The UK Web Archive: continuing our work behind the scenes</a></td><td>30 👍</td><td>2 💬</td></tr>
-<tr><td>9.</td><td><a href='https://github.com/utmapp/UTM/releases/tag/v5.0.8'>UTM 5 brings snapshots and disposable VMs to Apple Virtualization</a></td><td>278 👍</td><td>27 💬</td></tr>
-<tr><td>10.</td><td><a href='https://www.filfre.net/2026/12/baldurs-gate-ii/'>Baldur's Gate II</a></td><td>188 👍</td><td>74 💬</td></tr>
+<tr><td>1.</td><td><a href='https://eieio.games/shellvetica/'>Shellvetica</a></td><td>388 👍</td><td>74 💬</td></tr>
+<tr><td>2.</td><td><a href='https://www.adriankrebs.ch/hn-lab-sentiment/'>Show HN: Tracking HN sentiment on AI labs and their models</a></td><td>82 👍</td><td>35 💬</td></tr>
+<tr><td>3.</td><td><a href='https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/'>Beating optimized CUDA with ordinary Rust</a></td><td>161 👍</td><td>74 💬</td></tr>
+<tr><td>4.</td><td><a href='https://github.com/erfanzar/inferrex'>Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE i...</a></td><td>245 👍</td><td>64 💬</td></tr>
+<tr><td>5.</td><td><a href='https://blog.okturtles.org/2026/12/chelonia-bounty/'>500 Days and Counting: No Human or AI Has Collected Our $10k Securi...</a></td><td>24 👍</td><td>10 💬</td></tr>
+<tr><td>6.</td><td><a href='https://news.ycombinator.com/item?id=51019938'>Tell HN: Claude Is Stopping My Everything</a></td><td>1528 👍</td><td>667 💬</td></tr>
+<tr><td>7.</td><td><a href='https://quin.fyi/posts/skymall.html'>What the hell happened to SkyMall's IP addresses?</a></td><td>34 👍</td><td>5 💬</td></tr>
+<tr><td>8.</td><td><a href='https://www.baseten.co/blog/inference-engineering-for-decision-models/'>Inference Engineering for Decision Models</a></td><td>36 👍</td><td>3 💬</td></tr>
+<tr><td>9.</td><td><a href='https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html'>Claude 5.6 kills guaranteed JSON outputs and bills you when it fails</a></td><td>545 👍</td><td>158 💬</td></tr>
+<tr><td>10.</td><td><a href='https://news.ycombinator.com/item?id=51025030'>Tell HN: Anthropic doesn't need you forever</a></td><td>177 👍</td><td>194 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>23 Dec 2026, 14:24 UTC</b> · Data from Hacker News</sub>
+<b>23 Dec 2026, 19:12 UTC</b>
 
 ---
 
