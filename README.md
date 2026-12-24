@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct'>Judge Bans Meta Glasses Effective Immediately in the Netherlands</a></td><td>596 👍</td><td>264 💬</td></tr>
-<tr><td>2.</td><td><a href='https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda'>Jensen Huang says Nvidia will now be a frontier AI model company</a></td><td>383 👍</td><td>241 💬</td></tr>
-<tr><td>3.</td><td><a href='https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602'>Meta Glasses Banned in the Netherlands</a></td><td>337 👍</td><td>57 💬</td></tr>
-<tr><td>4.</td><td><a href='https://www.fermionresearch.com/research/neutrino-2/'>Neutrino-2: Frontier 26B Reasoning in 4.8 GB</a></td><td>507 👍</td><td>245 💬</td></tr>
-<tr><td>5.</td><td><a href='https://loyal.ai/puli1.5'>Loyal Puli 1.5</a></td><td>20 👍</td><td>7 💬</td></tr>
-<tr><td>6.</td><td><a href='https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden'>Sale of Meta glasses banned in the Netherlands</a></td><td>95 👍</td><td>10 💬</td></tr>
-<tr><td>7.</td><td><a href='https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/'>New technology can diagnose four deadly diseases in an hour with li...</a></td><td>89 👍</td><td>43 💬</td></tr>
-<tr><td>8.</td><td><a href='https://eieio.games/shellvetica/'>Shellvetica</a></td><td>1203 👍</td><td>157 💬</td></tr>
-<tr><td>9.</td><td><a href='https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942'>Samsung moves SmartThings API access behind paywall</a></td><td>146 👍</td><td>53 💬</td></tr>
-<tr><td>10.</td><td><a href='https://mackgrenfell.com/berlin-wall'>Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 g...</a></td><td>80 👍</td><td>43 💬</td></tr>
+<tr><td>1.</td><td><a href='https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight'>Open-source AI backers are organizing for a Washington fight</a></td><td>148 👍</td><td>21 💬</td></tr>
+<tr><td>2.</td><td><a href='https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/'>An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</a></td><td>253 👍</td><td>117 💬</td></tr>
+<tr><td>3.</td><td><a href='https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records'>The CIA Station in Mexico: The Last JFK Assassination Records Secrets</a></td><td>75 👍</td><td>9 💬</td></tr>
+<tr><td>4.</td><td><a href='https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html'>An Ode to Header Files</a></td><td>14 👍</td><td>2 💬</td></tr>
+<tr><td>5.</td><td><a href='https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/'>Dutch court orders Meta to halt sales of smart glasses in the Nethe...</a></td><td>416 👍</td><td>878 💬</td></tr>
+<tr><td>6.</td><td><a href='https://www.manton.org/2026/12/24/the-app-store-and-the.html'>The App Store and the end of software scarcity</a></td><td>21 👍</td><td>5 💬</td></tr>
+<tr><td>7.</td><td><a href='https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0'>Getting Started with Open Models</a></td><td>46 👍</td><td>4 💬</td></tr>
+<tr><td>8.</td><td><a href='https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html'>For decades, he unclogged Mexico City's sewers. No one wants to rep...</a></td><td>29 👍</td><td>11 💬</td></tr>
+<tr><td>9.</td><td><a href='https://github.com/margelo/nitro-ui'>NitroUI builds native iOS and Android apps with React and TypeScript</a></td><td>12 👍</td><td>5 💬</td></tr>
+<tr><td>10.</td><td><a href='https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda'>Jensen Huang says Nvidia will now be a frontier AI model company</a></td><td>891 👍</td><td>530 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>24 Dec 2026, 14:26 UTC</b> · Data from Hacker News</sub>
+<b>24 Dec 2026, 19:03 UTC</b>
 
 ---
 
