@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://grugbrain.dev/'>The Grug Brained Developer</a></td><td>65 👍</td><td>15 💬</td></tr>
-<tr><td>2.</td><td><a href='https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/'>Ruby 4.1.0 Released</a></td><td>79 👍</td><td>16 💬</td></tr>
-<tr><td>3.</td><td><a href='https://japan.kfc.co.jp/news_release/8208'>KFC Japan breach exposes up to 17.45M app accounts</a></td><td>62 👍</td><td>11 💬</td></tr>
-<tr><td>4.</td><td><a href='https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight'>Open-source AI backers are organizing for a Washington fight</a></td><td>1741 👍</td><td>617 💬</td></tr>
-<tr><td>5.</td><td><a href='https://twitter.com/ky__zo/status/2136193907243286847'>Opus disagreed with my decisions changed my project and lied about it</a></td><td>185 👍</td><td>64 💬</td></tr>
-<tr><td>6.</td><td><a href='https://pixelart.studio/'>Show HN: Open-source Pixel Art games harness</a></td><td>43 👍</td><td>28 💬</td></tr>
-<tr><td>7.</td><td><a href='https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0'>Getting Started with Open Models</a></td><td>1246 👍</td><td>167 💬</td></tr>
-<tr><td>8.</td><td><a href='https://twitter.com/wufang40615703/status/2136311263143874671'>Opus had silently removed full protein sequences from our mutation ...</a></td><td>1019 👍</td><td>319 💬</td></tr>
-<tr><td>9.</td><td><a href='https://github.com/cl3m/swift-native'>Show HN: Swift Native – iOS and Android apps in Swift with hot reload</a></td><td>4 👍</td><td>0 💬</td></tr>
-<tr><td>10.</td><td><a href='https://www.openwall.com/lists/oss-security/2026/12/24/12'>Backdoor in upstream anacron since Dec 2025</a></td><td>627 👍</td><td>240 💬</td></tr>
+<tr><td>1.</td><td><a href='https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793'>Found a backdoor on my NixOS laptop</a></td><td>361 👍</td><td>230 💬</td></tr>
+<tr><td>2.</td><td><a href='https://docs.inference.coop/'>Inference Cooperative is AI under users' control</a></td><td>138 👍</td><td>44 💬</td></tr>
+<tr><td>3.</td><td><a href='https://grugbrain.dev/'>The Grug Brained Developer (2022)</a></td><td>439 👍</td><td>146 💬</td></tr>
+<tr><td>4.</td><td><a href='https://freenet.org/about/news/freenet-1-0/'>Freenet 1.0: Freenet is a decentralized replacement for the World W...</a></td><td>30 👍</td><td>4 💬</td></tr>
+<tr><td>5.</td><td><a href='https://news.ycombinator.com/item?id=51050528'>Ask HN: Does Anthropic use opted-out Claude traces to build RL envi...</a></td><td>147 👍</td><td>106 💬</td></tr>
+<tr><td>6.</td><td><a href='https://japan.kfc.co.jp/news_release/8208'>KFC Japan breach exposes up to 17.45M app accounts</a></td><td>196 👍</td><td>115 💬</td></tr>
+<tr><td>7.</td><td><a href='https://hol.org/blog/france-antai-amendes-fine-payment-suspended'>France suspends online fine payments after ANSSI confirms compromise</a></td><td>116 👍</td><td>32 💬</td></tr>
+<tr><td>8.</td><td><a href='https://austinhenley.com/blog/challengingprojects.html'>Challenging projects every programmer should try (2019)</a></td><td>9 👍</td><td>1 💬</td></tr>
+<tr><td>9.</td><td><a href='https://microsprite.com/'>Show HN: Microsprite – Pixel art editor with Godot/Phaser export an...</a></td><td>18 👍</td><td>3 💬</td></tr>
+<tr><td>10.</td><td><a href='https://www.tomdco.com/projects/chronos'>Chronos – Can you tell when a video was recorded from the hum in th...</a></td><td>11 👍</td><td>2 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>25 Dec 2026, 14:20 UTC</b> · Data from Hacker News</sub>
+<b>25 Dec 2026, 18:54 UTC</b>
 
 ---
 
