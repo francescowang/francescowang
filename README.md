@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://github.com/MaxGramser/homeassistant_espscreen'>Show HN: Touch screens for Home Assistant – esphome / lvgl</a></td><td>106 👍</td><td>20 💬</td></tr>
-<tr><td>2.</td><td><a href='https://namios.dev/#'>Simpler, Faster, Alternative to Nix</a></td><td>22 👍</td><td>2 💬</td></tr>
-<tr><td>3.</td><td><a href='https://freenet.org/about/news/freenet-1-0/'>Freenet 1.0</a></td><td>1257 👍</td><td>443 💬</td></tr>
-<tr><td>4.</td><td><a href='https://news.ycombinator.com/item?id=51053147'>Ask HN: What fiction books have you been reading in 2026?</a></td><td>493 👍</td><td>735 💬</td></tr>
-<tr><td>5.</td><td><a href='https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era'>End of an Era</a></td><td>610 👍</td><td>519 💬</td></tr>
-<tr><td>6.</td><td><a href='https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00'>Happy Eyeballs v3 in Firefox</a></td><td>101 👍</td><td>60 💬</td></tr>
-<tr><td>7.</td><td><a href='https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic'>Glibc cbrt is not monotonic</a></td><td>27 👍</td><td>4 💬</td></tr>
-<tr><td>8.</td><td><a href='https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/'>Thin NbP wires outperform copper in computer chips</a></td><td>107 👍</td><td>65 💬</td></tr>
-<tr><td>9.</td><td><a href='https://9mothers.com/careers'>9 Mothers (YC P26) Is Hiring in Austin, TX</a></td><td>1 👍</td><td>0 💬</td></tr>
-<tr><td>10.</td><td><a href='https://docs.inference.coop/'>Inference Cooperative</a></td><td>396 👍</td><td>134 💬</td></tr>
+<tr><td>1.</td><td><a href='https://epoch.ai/data-insights/laptop-open-models-eci-gap'>Frontier AI arrives in laptop-sized open models approximately 11 mo...</a></td><td>185 👍</td><td>79 💬</td></tr>
+<tr><td>2.</td><td><a href='https://news.ycombinator.com/item?id=51061881'>Everyone is building something and no one is using anything</a></td><td>416 👍</td><td>299 💬</td></tr>
+<tr><td>3.</td><td><a href='https://status.blackboard.com/incidents/c35ypdd8l8zq'>Global Blackboard service outage due to security incident</a></td><td>47 👍</td><td>8 💬</td></tr>
+<tr><td>4.</td><td><a href='https://status.gem.com'>We are investigating a security incident affecting the Gem platform</a></td><td>64 👍</td><td>39 💬</td></tr>
+<tr><td>5.</td><td><a href='https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/'>Using Opus 5.6? Check your projects/skills with another provider im...</a></td><td>239 👍</td><td>77 💬</td></tr>
+<tr><td>6.</td><td><a href='https://news.ycombinator.com/item?id=51063238'>Ask HN: What is with the whole stop reading code posts?</a></td><td>33 👍</td><td>25 💬</td></tr>
+<tr><td>7.</td><td><a href='https://namios.dev/#'>Simpler, Faster, Alternative to Nix</a></td><td>208 👍</td><td>106 💬</td></tr>
+<tr><td>8.</td><td><a href='https://github.com/MaxGramser/homeassistant_espscreen'>Show HN: Touch screens for Home Assistant – esphome / lvgl</a></td><td>181 👍</td><td>51 💬</td></tr>
+<tr><td>9.</td><td><a href='https://freenet.org/about/news/freenet-1-0/'>Freenet 1.0</a></td><td>1331 👍</td><td>488 💬</td></tr>
+<tr><td>10.</td><td><a href='https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era'>End of an Era</a></td><td>830 👍</td><td>699 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>26 Dec 2026, 13:46 UTC</b> · Data from Hacker News</sub>
+<b>26 Dec 2026, 17:47 UTC</b>
 
 ---
 
