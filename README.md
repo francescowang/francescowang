@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://eprint.iacr.org/2026/3595'>New Collision Attacks on SHA-512 (37- and 38-step practical collisi...</a></td><td>171 👍</td><td>44 💬</td></tr>
-<tr><td>2.</td><td><a href='https://asahilinux.org/2026/12/progress-report-7-4/'>Asahi Linux Progress Linux 7.4</a></td><td>158 👍</td><td>67 💬</td></tr>
-<tr><td>3.</td><td><a href='https://jbkempf.com/blog/2026/dav1d-1.6.0/'>Dav1d 1.6.0 Concorde</a></td><td>182 👍</td><td>38 💬</td></tr>
-<tr><td>4.</td><td><a href='https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/'>Filling arbitrary shapes with non-overlapping procedural floral pat...</a></td><td>412 👍</td><td>31 💬</td></tr>
-<tr><td>5.</td><td><a href='https://sylvestre.dev/blog/human-mouse-movement'>I spent 4 days trying to fake a human mouse</a></td><td>84 👍</td><td>35 💬</td></tr>
-<tr><td>6.</td><td><a href='https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone'>He was one of the World's most wanted men. So he bought a west Afri...</a></td><td>34 👍</td><td>10 💬</td></tr>
-<tr><td>7.</td><td><a href='https://www.nippon.com/en/articles/-/58275'>Japan's word of the year is 'gyurareru', a term for losing your job...</a></td><td>221 👍</td><td>152 💬</td></tr>
-<tr><td>8.</td><td><a href='https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and'>Meta-review identifies what works and what doesn't, to reduce crime...</a></td><td>136 👍</td><td>189 💬</td></tr>
-<tr><td>9.</td><td><a href='https://www.fau.eu/2026/12/news/dem-schillern-der-vogelfedern-auf-der-spur/'>Unraveling the Iridescence of Bird Feathers</a></td><td>10 👍</td><td>0 💬</td></tr>
-<tr><td>10.</td><td><a href='https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/'>You Can't Force People to Fix Things: An Interview with Colin Percival</a></td><td>96 👍</td><td>35 💬</td></tr>
+<tr><td>1.</td><td><a href='https://epoch.ai/data-insights/nvidia-euv-capacity-share'>Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023</a></td><td>202 👍</td><td>124 💬</td></tr>
+<tr><td>2.</td><td><a href='https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/'>Pulling Up the Ladder, Locking Down the Future</a></td><td>130 👍</td><td>54 💬</td></tr>
+<tr><td>3.</td><td><a href='https://eprint.iacr.org/2026/3595'>New Collision Attacks on SHA-512 (37- and 38-step practical collisi...</a></td><td>397 👍</td><td>131 💬</td></tr>
+<tr><td>4.</td><td><a href='http://chunkofcoal.com/posts/gpu-json/'>JSON Huang: an algorithm for parsing JSON on GPUs</a></td><td>56 👍</td><td>13 💬</td></tr>
+<tr><td>5.</td><td><a href='https://tinyapps.org/'>Tinyapps.org: catalog of <1.44MB software for Windows and Mac</a></td><td>173 👍</td><td>22 💬</td></tr>
+<tr><td>6.</td><td><a href='https://events.ccc.de/congress/2026/infos/startpage.html'>Model_Citizens: 40th Chaos Communication Congress</a></td><td>85 👍</td><td>31 💬</td></tr>
+<tr><td>7.</td><td><a href='https://asahilinux.org/2026/12/progress-report-7-4/'>Asahi Linux Progress Linux 7.4</a></td><td>323 👍</td><td>132 💬</td></tr>
+<tr><td>8.</td><td><a href='https://sylvestre.dev/blog/human-mouse-movement'>I spent 4 days trying to fake a human mouse</a></td><td>227 👍</td><td>68 💬</td></tr>
+<tr><td>9.</td><td><a href='https://github.com/LewisOrton/tailremote'>Tailremote, a WebRTC desktop streaming that fits on a floppy</a></td><td>62 👍</td><td>18 💬</td></tr>
+<tr><td>10.</td><td><a href='https://jbkempf.com/blog/2026/dav1d-1.6.0/'>Dav1d 1.6.0 Concorde</a></td><td>229 👍</td><td>45 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>27 Dec 2026, 14:01 UTC</b> · Data from Hacker News</sub>
+<b>27 Dec 2026, 18:10 UTC</b>
 
 ---
 
