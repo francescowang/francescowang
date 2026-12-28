@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://www.openssh.org/releasenotes.html'>OpenSSH 10.7</a></td><td>320 👍</td><td>64 💬</td></tr>
-<tr><td>2.</td><td><a href='https://github.com/fournarin/claymation'>Claymation with Three.js</a></td><td>29 👍</td><td>1 💬</td></tr>
-<tr><td>3.</td><td><a href='https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/'>A SpaceX Odyssey: Hacking the Starlink User Terminal</a></td><td>134 👍</td><td>16 💬</td></tr>
-<tr><td>4.</td><td><a href='https://twitter.com/centendwiz/status/2137249654743941211'>Anthropic is stealing researchers' work and banning their accounts?</a></td><td>902 👍</td><td>276 💬</td></tr>
-<tr><td>5.</td><td><a href='https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html'>A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear ...</a></td><td>72 👍</td><td>34 💬</td></tr>
-<tr><td>6.</td><td><a href='https://www.qbasically.com/'>QBasically</a></td><td>52 👍</td><td>12 💬</td></tr>
-<tr><td>7.</td><td><a href='https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory'>Magic the Gathering and D&D staff have unionized</a></td><td>122 👍</td><td>42 💬</td></tr>
-<tr><td>8.</td><td><a href='https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/'>Writing Leads to Thinking</a></td><td>685 👍</td><td>157 💬</td></tr>
-<tr><td>9.</td><td><a href='https://fastapi.tiangolo.com/tutorial/mcp/'>FastAPI now supports MCP (powered by FastMCP)</a></td><td>99 👍</td><td>29 💬</td></tr>
-<tr><td>10.</td><td><a href='https://axxzywastaken.github.io/aurora-feed/'>M4 Max on Linux: up to 2.8× the battery life</a></td><td>685 👍</td><td>336 💬</td></tr>
+<tr><td>1.</td><td><a href='https://de-claude.net/'>Time to DeClaude</a></td><td>656 👍</td><td>132 💬</td></tr>
+<tr><td>2.</td><td><a href='https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/'>Linux man-pages are no longer maintained due to lack of funding</a></td><td>400 👍</td><td>178 💬</td></tr>
+<tr><td>3.</td><td><a href='https://github.com/LayoutXML/Umber-Finch-check'>Check if Claude's trojan ran on your device</a></td><td>374 👍</td><td>122 💬</td></tr>
+<tr><td>4.</td><td><a href='https://publicdomainreview.org/features/entering-the-public-domain/2027/'>What will enter the public domain in 2027?</a></td><td>196 👍</td><td>52 💬</td></tr>
+<tr><td>5.</td><td><a href='https://github.com/fournarin/claymation'>Claymation with Three.js</a></td><td>513 👍</td><td>92 💬</td></tr>
+<tr><td>6.</td><td><a href='https://lava.security/blog/ansible-galaxy-compromise'>Major breach of Ansible's official registry</a></td><td>372 👍</td><td>83 💬</td></tr>
+<tr><td>7.</td><td><a href='https://edison-land.github.io/fraude/?lang=en'>Fraude – Anthropic Wall of Shame</a></td><td>86 👍</td><td>7 💬</td></tr>
+<tr><td>8.</td><td><a href='https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer'>The Mind of a DeepSeek Engineer</a></td><td>155 👍</td><td>60 💬</td></tr>
+<tr><td>9.</td><td><a href='https://lamaterial.com/p/x2-six-flags-investigation'>Regulators Blamed Brain Injuries Related to Six Flags' Roller Coast...</a></td><td>70 👍</td><td>12 💬</td></tr>
+<tr><td>10.</td><td><a href='https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875'>Mosquito biting preferences at a large music festival</a></td><td>75 👍</td><td>38 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>28 Dec 2026, 17:17 UTC</b> · Data from Hacker News</sub>
+<b>28 Dec 2026, 22:50 UTC</b>
 
 ---
 
