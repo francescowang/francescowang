@@ -254,15 +254,15 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>📊 % Change</th>
 <th>📅 As Of</th>
 </tr>
-<tr><td><b>VUAG.L</b></td><td>112.22</td><td>🟢 +0.70</td><td>+0.63%</td><td>28 Dec 2026, 17:17 UTC</td></tr>
-<tr><td><b>VWRL.L</b></td><td>138.03</td><td>🟢 +0.68</td><td>+0.50%</td><td>28 Dec 2026, 17:17 UTC</td></tr>
-<tr><td><b>SPY</b></td><td>737.45</td><td>🔴 -2.39</td><td>-0.32%</td><td>28 Dec 2026, 17:17 UTC</td></tr>
-<tr><td><b>QQQ</b></td><td>676.17</td><td>🔴 -3.58</td><td>-0.53%</td><td>28 Dec 2026, 17:17 UTC</td></tr>
-<tr><td><b>ARKK</b></td><td>75.59</td><td>🔴 -1.41</td><td>-1.83%</td><td>28 Dec 2026, 17:17 UTC</td></tr>
-<tr><td><b>VTI</b></td><td>363.46</td><td>🔴 -1.09</td><td>-0.30%</td><td>28 Dec 2026, 17:17 UTC</td></tr>
+<tr><td><b>VUAG.L</b></td><td>112.22</td><td>🟢 +0.70</td><td>+0.63%</td><td>28 Dec 2026, 22:32 UTC</td></tr>
+<tr><td><b>VWRL.L</b></td><td>138.03</td><td>🟢 +0.68</td><td>+0.50%</td><td>28 Dec 2026, 22:32 UTC</td></tr>
+<tr><td><b>SPY</b></td><td>738.58</td><td>🔴 -1.26</td><td>-0.17%</td><td>28 Dec 2026, 22:32 UTC</td></tr>
+<tr><td><b>QQQ</b></td><td>678.67</td><td>🔴 -1.08</td><td>-0.16%</td><td>28 Dec 2026, 22:32 UTC</td></tr>
+<tr><td><b>ARKK</b></td><td>76.01</td><td>🔴 -0.99</td><td>-1.29%</td><td>28 Dec 2026, 22:32 UTC</td></tr>
+<tr><td><b>VTI</b></td><td>363.99</td><td>🔴 -0.56</td><td>-0.15%</td><td>28 Dec 2026, 22:32 UTC</td></tr>
 </table>
 
-<sub>🕐 Last market update: <b>28 Dec 2026, 17:17 UTC</b> · Data from Yahoo Finance</sub>
+<b>28 Dec 2026, 22:32 UTC</b> · Data from Yahoo Finance</sub>
 
 ---
 
