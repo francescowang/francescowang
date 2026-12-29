@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/'>Google says attacker copied Gemini 4 Hydrogen and Carbon code</a></td><td>339 👍</td><td>198 💬</td></tr>
-<tr><td>2.</td><td><a href='https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html'>Sony updates PlayStation privacy policy with AI rules users can't o...</a></td><td>393 👍</td><td>218 💬</td></tr>
-<tr><td>3.</td><td><a href='https://github.com/constantterm/gln/tree/main'>Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.</a></td><td>91 👍</td><td>10 💬</td></tr>
-<tr><td>4.</td><td><a href='https://kantiai.com/'>Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model</a></td><td>33 👍</td><td>9 💬</td></tr>
-<tr><td>5.</td><td><a href='https://thinkingmachines.ai/blog/taming-reward-seeking/'>Taming Reward Seeking in Inkling 2 Small and Mini</a></td><td>85 👍</td><td>10 💬</td></tr>
-<tr><td>6.</td><td><a href='https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html'>Those times the US military tried to shoot down the planet Venus</a></td><td>170 👍</td><td>44 💬</td></tr>
-<tr><td>7.</td><td><a href='https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude'>Removing a fraud prevention test from Claude</a></td><td>938 👍</td><td>661 💬</td></tr>
-<tr><td>8.</td><td><a href='https://twitter.com/dennisivy11/status/2137618379943084101'>I'm starting to feel like I need a lawyer present when talking to C...</a></td><td>57 👍</td><td>8 💬</td></tr>
-<tr><td>9.</td><td><a href='https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner'>Anthropic removes Claude feature that silently scanned your devices</a></td><td>326 👍</td><td>121 💬</td></tr>
-<tr><td>10.</td><td><a href='https://openuncensored.com'>OpenRouter for Uncensored Models</a></td><td>544 👍</td><td>184 💬</td></tr>
+<tr><td>1.</td><td><a href='https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/'>Unauthorized exfiltration from a testing environment</a></td><td>1212 👍</td><td>629 💬</td></tr>
+<tr><td>2.</td><td><a href='https://380kv.eu/'>Europe's Electricity, Live</a></td><td>333 👍</td><td>121 💬</td></tr>
+<tr><td>3.</td><td><a href='https://sbcl.org/news.html#2.7.0'>SBCL 2.7.0 Released</a></td><td>46 👍</td><td>7 💬</td></tr>
+<tr><td>4.</td><td><a href='https://github.com/simeronAI/marlin'>Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s</a></td><td>316 👍</td><td>86 💬</td></tr>
+<tr><td>5.</td><td><a href='https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html'>Sony updates PlayStation privacy policy with AI rules users can't o...</a></td><td>626 👍</td><td>354 💬</td></tr>
+<tr><td>6.</td><td><a href='https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch'>Building language models from scratch [video]</a></td><td>158 👍</td><td>15 💬</td></tr>
+<tr><td>7.</td><td><a href='https://osano.ai/words/anthropic-is-evil'>Anthropic: The Terrible, Horrible, No Good, Bad Company</a></td><td>263 👍</td><td>110 💬</td></tr>
+<tr><td>8.</td><td><a href='https://github.com/kpdyer/dualcoll'>The First Collisions for MD5 + SHA-1 and MD5 + SHA-0</a></td><td>75 👍</td><td>11 💬</td></tr>
+<tr><td>9.</td><td><a href='https://arxiv.org/abs/2609.16720'>Discovery of radio emission from the exoplanet β Pictoris b</a></td><td>27 👍</td><td>9 💬</td></tr>
+<tr><td>10.</td><td><a href='https://kantiai.com/'>Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model</a></td><td>182 👍</td><td>69 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>29 Dec 2026, 15:29 UTC</b> · Data from Hacker News</sub>
+<b>29 Dec 2026, 20:16 UTC</b>
 
 ---
 
