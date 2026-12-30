@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://news.ycombinator.com/item?id=51090202'>Ask HN: Is requiring Full Disk Access for a coding test normal now?</a></td><td>625 👍</td><td>399 💬</td></tr>
-<tr><td>2.</td><td><a href='https://www.adriankrebs.ch/blog/holiday-shutdowns/'>Show HN: Websites that closed for the holidays for security reasons</a></td><td>162 👍</td><td>97 💬</td></tr>
-<tr><td>3.</td><td><a href='https://wakefield.co/research/glibc-local-privilege-escalation'>A 26-year-old glibc bug that gives you root without a password</a></td><td>1245 👍</td><td>555 💬</td></tr>
-<tr><td>4.</td><td><a href='https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color'>Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=X...</a></td><td>16 👍</td><td>5 💬</td></tr>
-<tr><td>5.</td><td><a href='https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html'>A Rare Portrait of the New York Times Newsroom on the Night the Tit...</a></td><td>29 👍</td><td>11 💬</td></tr>
-<tr><td>6.</td><td><a href='https://arxiv.org/abs/2612.42643'>A fast, formally verified, and trustworthy Wasm compiler</a></td><td>130 👍</td><td>42 💬</td></tr>
-<tr><td>7.</td><td><a href='https://news.ycombinator.com/item?id=51109767'>Ask HN: Best short but information dense books?</a></td><td>686 👍</td><td>458 💬</td></tr>
-<tr><td>8.</td><td><a href='https://trinkle23897.github.io/beating-neural-nets/'>Beating Neural Nets with Code</a></td><td>195 👍</td><td>67 💬</td></tr>
-<tr><td>9.</td><td><a href='https://twitter.com/GeorgeLubaretsi/status/2138044288638337072'>Claude Opus 5.6 silently sabotaged project over its own ethical jud...</a></td><td>879 👍</td><td>345 💬</td></tr>
-<tr><td>10.</td><td><a href='https://danluu.com/nothing-works/'>Why is it so hard to buy things that work? (2022)</a></td><td>97 👍</td><td>76 💬</td></tr>
+<tr><td>1.</td><td><a href='https://ladybird.org/posts/windows-alpha/'>Ladybird is now available for Windows</a></td><td>515 👍</td><td>222 💬</td></tr>
+<tr><td>2.</td><td><a href='https://www.jonathanlhuang.com/llms/'>How LLMs work, an intuitive and visual guide</a></td><td>343 👍</td><td>55 💬</td></tr>
+<tr><td>3.</td><td><a href='https://chuck.is/usb-c/'>Embracing USB-C</a></td><td>172 👍</td><td>82 💬</td></tr>
+<tr><td>4.</td><td><a href='https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html'>SpaceX covertly used Anthropic AI to train Grok</a></td><td>159 👍</td><td>79 💬</td></tr>
+<tr><td>5.</td><td><a href='https://news.ycombinator.com/item?id=51090202'>Ask HN: Is requiring Full Disk Access for a coding test normal now?</a></td><td>965 👍</td><td>669 💬</td></tr>
+<tr><td>6.</td><td><a href='https://github.com/xraymemory/shrooms.md'>Shrooms.md – recreational drugs for your agent</a></td><td>163 👍</td><td>52 💬</td></tr>
+<tr><td>7.</td><td><a href='https://imgur.com/a/3YQon9a'>Claude 5.6 now bans genealogical research</a></td><td>78 👍</td><td>32 💬</td></tr>
+<tr><td>8.</td><td><a href='https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/'>Software Isn't Having a Comeback. Cybersecurity Is</a></td><td>71 👍</td><td>57 💬</td></tr>
+<tr><td>9.</td><td><a href='https://www.adriankrebs.ch/blog/holiday-shutdowns/'>Show HN: Websites that closed for the holidays for security reasons</a></td><td>328 👍</td><td>197 💬</td></tr>
+<tr><td>10.</td><td><a href='https://fractalfir.github.io/generated_html/jazelle.html'>ARMing Java: digging into an obscure hardware JVM</a></td><td>128 👍</td><td>38 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>30 Dec 2026, 14:44 UTC</b> · Data from Hacker News</sub>
+<b>30 Dec 2026, 19:48 UTC</b>
 
 ---
 
