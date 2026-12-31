@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://github.com/DavidBellamy/claude-sift-beacon-evidence'>Claude Sift Beacon Evidence</a></td><td>841 👍</td><td>312 💬</td></tr>
-<tr><td>2.</td><td><a href='https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html'>Performance Prompts</a></td><td>88 👍</td><td>14 💬</td></tr>
-<tr><td>3.</td><td><a href='https://news.ycombinator.com/item?id=51130763'>Tell HN: Happy New Year</a></td><td>343 👍</td><td>129 💬</td></tr>
-<tr><td>4.</td><td><a href='https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/'>JD.com to train 100k engineers to run robots remotely</a></td><td>11 👍</td><td>0 💬</td></tr>
-<tr><td>5.</td><td><a href='https://ghuntley.com/quine/'>9,502 programming languages in one self-reproducing loop</a></td><td>46 👍</td><td>41 💬</td></tr>
-<tr><td>6.</td><td><a href='https://f-droid.org/packages/org.chromium.chrome.fdroid/'>Chromium, The open-source web browser Google Chrome is built from, ...</a></td><td>146 👍</td><td>46 💬</td></tr>
-<tr><td>7.</td><td><a href='https://leejo.github.io/2026/12/31/liability/'>Maybe We're All a Bit Liable?</a></td><td>15 👍</td><td>3 💬</td></tr>
-<tr><td>8.</td><td><a href='https://news.ycombinator.com/item?id=51131916'>4chan has now banned real pornography site-wide</a></td><td>164 👍</td><td>203 💬</td></tr>
-<tr><td>9.</td><td><a href='https://csrc.nist.gov/projects/crypto-transitions'>Cryptographic Algorithm Transitions</a></td><td>645 👍</td><td>396 💬</td></tr>
-<tr><td>10.</td><td><a href='https://ladybird.org/posts/windows-alpha/'>Ladybird is now available for Windows</a></td><td>1238 👍</td><td>566 💬</td></tr>
+<tr><td>1.</td><td><a href='https://github.com/DavidBellamy/claude-sift-beacon-evidence'>Claude Sift Beacon Evidence</a></td><td>258 👍</td><td>467 💬</td></tr>
+<tr><td>2.</td><td><a href='https://river.ai/river-1-base'>River-1-Base: 2.66T-parameter open-weight model</a></td><td>87 👍</td><td>14 💬</td></tr>
+<tr><td>3.</td><td><a href='https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass'>ChatGPT Desktop uploads local code with training and analytics off</a></td><td>1067 👍</td><td>382 💬</td></tr>
+<tr><td>4.</td><td><a href='https://nimony.org/version_6_0_0.html'>Nimony 6.0.0 – The final evolution of Nim</a></td><td>96 👍</td><td>22 💬</td></tr>
+<tr><td>5.</td><td><a href='https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/'>"Good Enough" Local Inference on Mac</a></td><td>196 👍</td><td>113 💬</td></tr>
+<tr><td>6.</td><td><a href='https://orlp.net/blog/anchorsort/'>Anchorsort: Simple Stable In-Place O(n log n) Sorting</a></td><td>11 👍</td><td>1 💬</td></tr>
+<tr><td>7.</td><td><a href='https://lwn.net/Articles/1117144/'>Niri 26.12 Released</a></td><td>131 👍</td><td>69 💬</td></tr>
+<tr><td>8.</td><td><a href='https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html'>Performance Prompts</a></td><td>233 👍</td><td>37 💬</td></tr>
+<tr><td>9.</td><td><a href='https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/'>Researcher Used an iPhone Camera and AI to Reconstruct Sound from a...</a></td><td>94 👍</td><td>67 💬</td></tr>
+<tr><td>10.</td><td><a href='https://news.ycombinator.com/item?id=51130763'>Tell HN: Happy New Year</a></td><td>569 👍</td><td>213 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>31 Dec 2026, 14:56 UTC</b> · Data from Hacker News</sub>
+<b>31 Dec 2026, 20:02 UTC</b>
 
 ---
 
