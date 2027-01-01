@@ -278,19 +278,19 @@ fun_fact: "This README updates itself regularly via GitHub Actions."
 <th>👍 Score</th>
 <th>💬 Comments</th>
 </tr>
-<tr><td>1.</td><td><a href='https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/'>localhost has automatic subdomains</a></td><td>289 👍</td><td>62 💬</td></tr>
-<tr><td>2.</td><td><a href='https://github.com/openai/codex/issues/71902'>Codex Desktop sends raw Git diffs to analytics with analytics disabled</a></td><td>793 👍</td><td>187 💬</td></tr>
-<tr><td>3.</td><td><a href='https://thelastshelf.org/'>The Last Shelf – A Project to Decentralize Anna's Archive</a></td><td>832 👍</td><td>182 💬</td></tr>
-<tr><td>4.</td><td><a href='https://news.ycombinator.com/item?id=51145835'>Tell HN: You can't ever change your Anthropic email</a></td><td>199 👍</td><td>131 💬</td></tr>
-<tr><td>5.</td><td><a href='https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/'>Dow dumped record amount of likely cancer-causing toxin into Missis...</a></td><td>378 👍</td><td>115 💬</td></tr>
-<tr><td>6.</td><td><a href='https://www.os2museum.com/wp/how-not-to-release-historic-source-code/'>How not to release historic source code (2024)</a></td><td>55 👍</td><td>13 💬</td></tr>
-<tr><td>7.</td><td><a href='https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home'>A toy phone sold on Amazon had a hidden program in it to check in a...</a></td><td>206 👍</td><td>64 💬</td></tr>
-<tr><td>8.</td><td><a href='https://river.ai/river-1-base'>River-1-Base: 2.66T-parameter open-weight model</a></td><td>961 👍</td><td>246 💬</td></tr>
-<tr><td>9.</td><td><a href='https://news.ycombinator.com/item?id=51139671'>Tell HN: Opus 5.5 is aggressively checking licenses</a></td><td>799 👍</td><td>573 💬</td></tr>
-<tr><td>10.</td><td><a href='https://explainextended.com/2025/12/31/happy-new-year-17/'>Lisp Interpreter in SQL (2025)</a></td><td>37 👍</td><td>0 💬</td></tr>
+<tr><td>1.</td><td><a href='https://microsoft.github.io/TRELLIS.3/'>TRELLIS.3</a></td><td>329 👍</td><td>117 💬</td></tr>
+<tr><td>2.</td><td><a href='https://ooopsie.dev/#program=sum-array'>OoOpsie: A new project from Matt Godbolt</a></td><td>172 👍</td><td>35 💬</td></tr>
+<tr><td>3.</td><td><a href='https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/'>localhost has automatic subdomains</a></td><td>716 👍</td><td>151 💬</td></tr>
+<tr><td>4.</td><td><a href='https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/'>What if the bottleneck is software demand, not supply?</a></td><td>236 👍</td><td>253 💬</td></tr>
+<tr><td>5.</td><td><a href='https://news.ycombinator.com/item?id=51150413'>Tell HN: Travis CI shutting down by July 2027</a></td><td>114 👍</td><td>28 💬</td></tr>
+<tr><td>6.</td><td><a href='https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking'>Newer Claude seems more willing to implement user tracking</a></td><td>147 👍</td><td>44 💬</td></tr>
+<tr><td>7.</td><td><a href='https://shellzine.net/chongqing-on-cyberpunk-35mm/'>Chongqing on Cyberpunk 35mm</a></td><td>142 👍</td><td>26 💬</td></tr>
+<tr><td>8.</td><td><a href='https://github.com/idlehandsdev/the-bell'>The Bell: A Muon Detecting Christmas Ornament</a></td><td>77 👍</td><td>6 💬</td></tr>
+<tr><td>9.</td><td><a href='https://standardebooks.org/blog/public-domain-day-2027'>Public Domain Day 2027 in Literature</a></td><td>135 👍</td><td>27 💬</td></tr>
+<tr><td>10.</td><td><a href='https://news.ycombinator.com/item?id=51150910'>Tell HN: Cloudflare took our platform offline over one customer's p...</a></td><td>38 👍</td><td>6 💬</td></tr>
 </table>
 
-<sub>🕐 Last news update: <b>01 Jan 2027, 15:25 UTC</b> · Data from Hacker News</sub>
+<b>01 Jan 2027, 20:14 UTC</b>
 
 ---
 
